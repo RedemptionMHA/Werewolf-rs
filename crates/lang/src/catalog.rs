@@ -84,9 +84,17 @@ impl LanguageCatalog {
     /// The serverless Worker starts from this catalog and inserts additional
     /// languages as they are loaded from static assets.
     pub fn english_only() -> Result<Self, LangError> {
-        let english = Arc::new(LanguageFile::embedded_english()?);
+        Self::from_english(Arc::new(LanguageFile::embedded_english()?))
+    }
+
+    pub fn from_english(english: Arc<LanguageFile>) -> Result<Self, LangError> {
+        if english.file_name != "English" {
+            return Err(LangError::MissingEnglish);
+        }
+
         let mut languages = BTreeMap::new();
         languages.insert(english.file_name.clone(), english.clone());
+
         Ok(Self { languages, english })
     }
 

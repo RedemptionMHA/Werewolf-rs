@@ -1,0 +1,2101 @@
+<?xml version='1.0' encoding='utf-8'?>
+<strings>
+  <language name="Persian NSFW" base="فارسی" variant="غیرمودبانه" owner="kiava" />
+  <string key="NotInGame">
+    <value>دیوث تو که تو بازی نیسی 😐</value>
+  </string>
+  <string key="PlayerStartedGame" isgif="true">
+    <value>  ژووون یه بازی ساده توسط {0} ساخته شد ! بپرید توی بازی کسکشا</value>
+    <value>یک بازی ساده توسط {0} ساخته شده... بپرید توی بازی کسکشا</value>
+  </string>
+  <string key="PlayerStartedChaosGame" isgif="true">
+    <value>اووووف یک بازی جدید ساخته شده توسط {0} زود جوین بدید </value>
+    <value>یه بازی جدید توسط این کسکش {0} ساخته شده...همگی زود جوین شید .</value>
+  </string>
+  <string key="NoJoinGameRunning">
+    <value>کسخل دیر رسیدی بازی شروع شده 😐</value>
+  </string>
+  <string key="AlreadyJoined">
+    <value>کسخل تو که توی بازی هستی  😐</value>
+  </string>
+  <string key="MinuteLeftToJoin">
+    <value>فقط 1 دقیقه مونده که join بشین</value>
+  </string>
+  <string key="SecondsLeftToJoin">
+    <value>فقط {0} ثانیه مونده که join بشین</value>
+  </string>
+  <string key="NotEnoughPlayers">
+    <value>زرت تعدادتون کمه دیوثا بازیو شروع نمی کنم گشادیم میاد 😐</value>
+  </string>
+  <string key="StartingGameWait">
+    <value>ژوون بازی شروع شد 😃 الان نقشتونو می گم جغیا</value>
+  </string>
+  <string key="BannedForExploit">
+    <value>من {0} رو بلاک کردم چون میخواست منو از کار بندازه دیوث! کسی حق نداره اسمشو با / شروع کنه</value>
+  </string>
+  <string key="ChangeNameToJoin">
+    <value>دیوث {0} اسمتو عوض کن تا بتونی وارد بازی بشی 😐</value>
+  </string>
+  <string key="PlayerLimitReached">
+    <value>شرمندم به خدا، ولی تعداد جقیا خیلی زیاد شده</value>
+  </string>
+  <string key="PlayerJoined">
+    <value>خب خوش اومدی {0} ما الان {1} نفر بازیکن داریم که باید حداقل {2} و خیلی زیادش {3} باشن</value>
+  </string>
+  <string key="PMTheBot">
+    <value>جغی عزیزم جناب {0} لطفا روی این {1} کلیک کن و شروع رو بزن وگرنه نمیتونم بهت بگم نقشت چیه دیوث 😐</value>
+  </string>
+  <string key="DeadFlee">
+    <value>جغی تو که مردیه ! مرده که نمیتونه فرار کنه! گمشو تو قبرت</value>
+  </string>
+  <string key="Flee">
+    <value>لول! {0} فرار کرد! جقیه ترسو</value>
+  </string>
+  <string key="PlayerRoleWas">
+    <value>خب اینطور که معلومه {0} نقشش {1} بود</value>
+  </string>
+  <string key="CountPlayersRemain">
+    <value>حالا {0} نفر باقی موندن</value>
+  </string>
+  <string key="DidntAsk">
+    <value>من که چیزی ازت نخواستم 😐</value>
+  </string>
+  <string key="NotPlaying">
+    <value>توی بازی نیستی دوست عزیز</value>
+  </string>
+  <string key="NoPlayerName">
+    <value>همچین بازیکنی نداشتیم</value>
+  </string>
+  <string key="AnswerNonValid">
+    <value>جوابت قابل قبول نیست</value>
+  </string>
+  <string key="WolfVotedKill">
+    <value>بچه ها {0} نظرش اینه {1} رو بخورین</value>
+  </string>
+  <string key="PlayerVotedLynch">
+    <value>خب {0} میخاد که {1} اعدام شه</value>
+  </string>
+  <string key="IdleKill">
+    <value>خب از اونجایی که {0} دو شب متوالی فقط جق میزد از بازی حذف می شه(لول) {1}</value>
+  </string>
+  <string key="TraitorTurnWolf">
+    <value>ای خایه مال جقی! گرگ شدی</value>
+  </string>
+  <string key="ChoiceAccepted">
+    <value>انتخاب پذیرفته شد</value>
+  </string>
+  <string key="BeholderSeer">
+    <value>\n پیشگو کسی نیست جز {0}</value>
+  </string>
+  <string key="ApprenticeNowSeer">
+    <value>{0} پیشگوی قبلی بود، به عنوان پیشگوی رزرو، الان تو پیشگو هستی 😐</value>
+  </string>
+  <string key="BeholderNewSeer">
+    <value>دادا {0} پیشگوی رزرو بود و الان به جای {1} پیشگویی میکنه</value>
+  </string>
+  <string key="SeerSees">
+    <value>جالبه بدونی {0} نقشش {1} هستش</value>
+  </string>
+  <string key="AskLynch">
+    <value>به کی رای میدی که اعدام شه؟</value>
+  </string>
+  <string key="AskDetect">
+    <value>کیو میخوای استعلام کنی؟</value>
+  </string>
+  <string key="AskShoot">
+    <value>به کی میخوای تیر بزنی؟ {0} گلوله داری</value>
+  </string>
+  <string key="AskVisit">
+    <value>جنده خانوم! میخوای بری خونه کی؟</value>
+  </string>
+  <string key="AskSee">
+    <value>کیو میخوای ببینی؟</value>
+  </string>
+  <string key="AskGuard">
+    <value>از کی میخوای نگهبانی کنی؟</value>
+  </string>
+  <string key="AskEat">
+    <value>کیو میخوای بخوری؟</value>
+  </string>
+  <string key="AskHunt">
+    <value>کیو میخوای شکار کنی؟</value>
+  </string>
+  <string key="AskRoleModel">
+    <value>الگوت کی باشه؟</value>
+  </string>
+  <string key="AskConvert">
+    <value>کیو میخوای عضو انجمنت کنی؟</value>
+  </string>
+  <string key="DiscussWith">
+    <value>  اول مطمئن شو با {0} هماهنگ کردی</value>
+  </string>
+  <string key="And">
+    <value> و </value>
+  </string>
+  <string key="RoleInfoCursed">
+    <value>تو نفرین شده ای یعنی الان روستایی هستی ولی اگه گرگا بخورنت گرگ میشی</value>
+  </string>
+  <string key="RoleInfoDetective">
+    <value>تو کاراگاهی. هر روز میتونی نقش یه نفر رو ازم بقهمی  ولی 40% ممکنه گرگا پیدات کنن و بگات بدن</value>
+  </string>
+  <string key="RoleInfoDrunk">
+    <value>جغیه الکلی کمتر بخور اون زهر ماریو 😐</value>
+    <value>جقیه الکلیه بدبخت اگه گرگا بخورنت مسموم میشن</value>
+  </string>
+  <string key="RoleInfoGuardianAngel">
+    <value>تو فرشته نگهبانی و هر شب میتونی جون یه نفر رو نجات بدی ولی اگه طرف گرگ باشه 50% ممکنه بگا بری</value>
+  </string>
+  <string key="RoleInfoGunner">
+    <value>تو تفنگدار هستی و 2 تا گلوله داری 😐. هر روز میتونی به یه نفر شلیک کنی ولی همه می فهمن.</value>
+  </string>
+  <string key="RoleInfoHarlot">
+    <value>ژووون تو جنده ایی😍😍 هر شب میتونی بری خونه یه نفر حال کنی. اگه روستایی باشه که خوش میگذرونین ولی اگه گرگ باشه جرت میده و میخورتت. اگه گرگ خونه اون روستایی باشه باز جزت میده بعد هردوتونو می خوره 😐</value>
+  </string>
+  <string key="RoleInfoTraitor">
+    <value>خایه مال کثیف! فعلا روستایی هستی ولی اگه همه گرگا بمیرن گرگ میشی. پیشگو میتونه استعلامت کنه ولی معلوم نیست بهش راستشو بگم</value>
+  </string>
+  <string key="RoleInfoWolf">
+    <value>تو الان یه گرگه جقی هستی! هر شب یه نفرو بخور</value>
+  </string>
+  <string key="RoleInfoSeer">
+    <value>تو پیشگو هستی. هر شب یه نفرو ازم بپرس تا بگم نقشش چیه</value>
+  </string>
+  <string key="RoleInfoVillager">
+    <value>تو یه روستایی جقی هستی. هیچ کاری نمی تونی کنی فقط جق می زنی 😐</value>
+  </string>
+  <string key="RoleInfoTanner">
+    <value>تو منافقی! اگه اعدامت کنن تو میبری 😐</value>
+  </string>
+  <string key="RoleInfoWildChild">
+    <value>تو وحشی هستی. یه نفرو به عنوان الگوت انتخاب کن، اگه بمیره تو گرگ میشی حله؟</value>
+  </string>
+  <string key="RoleInfoBeholder">
+    <value>تو ناظر هستی. یعنی بهت میگم کی پیشگوئه</value>
+  </string>
+  <string key="RoleInfoApprenticeSeer">
+    <value>تو پیشگوی رزرو هستی یعنی اگه پیشگوی اصلی بمیره تو پیشگو میشی جاکش 😐</value>
+  </string>
+  <string key="RoleInfoCultist">
+    <value>تو رئیس فرقه هستی، هر شب یه نفرو به فرقه خودت دعوت میکنی اگه همه بازیکنای زنده، عضو فرقه تو بشن تو میبری 😐</value>
+  </string>
+  <string key="RoleInfoCultistHunter">
+    <value>یه رئیس فرقه توی روستاس! هر شب یه نفرو به فرقه خودش دعوت میکنه. تو باید رییس فرقه و اعضای تخمیشو پیدا کنی و به گا بدی! 😐</value>
+  </string>
+  <string key="LynchTime">
+    <value>
+      خب دیگه شب شده و همه جمع میشن که رای بدن
+	  شما {0} ثانیه وقت دارین رای بدین که کیو میخواین اعدام کنین
+    </value>
+  </string>
+  <string key="DayTime">
+    <value>خب روز شد. شما {0} ثانیه وقت دارین زر بزنید</value>
+  </string>
+  <string key="NightTime">
+    <value>شب شد و همه گلنار بدست! بازیکنای نقش دار! شما {0} ثانیه وقت دارین هر گهی میخواید بخورید. من برم بزنم 😐</value>
+  </string>
+  <string key="LynchKill">
+    <value>اهالی روستا بعد از کلی جق رای خودشونو دادن و {0} رو کشتن. {1}</value>
+  </string>
+  <string key="LynchTie">
+    <value>اهالی روستا نتونستن یه تصمیم قاطع بگیرن. در نتیجه کسی اعدام نشد و همه برگشتن سر جقشون</value>
+  </string>
+  <string key="NoLynchVotes">
+    <value>عجب اوضاعی! هیشکی رای نداد و برگشتن جق بزنن</value>
+  </string>
+  <string key="DetectiveEaten">
+    <value>صبح روز بعد اهالی روستا میبینن کاراگاه جقیشونو گرگا بگا دادن. {0} به احترامت جق میزنیم</value>
+  </string>
+  <string key="GuardianEaten">
+    <value>صبح روز بعد، روستاییا میبینن که فرشته نگهبانشون یعنی {0} رو گرگا بگا دادن و کنارش یه دیلدو گذاشتنه به همراه گلنار</value>
+  </string>
+  <string key="GunnerEaten">
+    <value>صبح همه پا میشن میبینن تفنگدارشون یعنی {0} رو گرگا خوردن و گلنارش هم جفتشه</value>
+  </string>
+  <string key="SeerEaten">
+    <value>دیشب گرگای دیوث زدن پیشگو رو بگا دادن 😔  به احترام {0} یه جق میزنیم</value>
+  </string>
+  <string key="DrunkEaten">
+    <value>اه اه چه بوی الکلی میاد. گرگا دیشب مست و جقیه محله یعنی {0} رو خوردن و مسموم شدن</value>
+  </string>
+  <string key="FoolEaten">
+    <value>صبح شده و بدن تیکه تیکه شده ی جقی محله یعنی {0} رو میبینیم که گلنار به دست بگا رفته</value>
+  </string>
+  <string key="DefaultEaten">
+    <value>آخه این روستایی ساده بدبخت به شما چیکار داشت که خوردینش کثافتا! یه گوشه نشسته بود داشت لایو میدید. خدا بیامرزتت {0} جقی خوبی بودی 😢😢  {1}</value>
+  </string>
+  <string key="HunterKilledCultist">
+    <value>اینطور که معلومه شکارچی دیشب زده رئیس فرقه {0} رو بگا داده</value>
+  </string>
+  <string key="NoAttack">
+    <value>در اوج ناباوری دیشب حمله ای صورت نگرفته پس به گا رفتیم، ممد گرگه</value>
+  </string>
+  <string key="CursedBitten">
+    <value>گرگا خوردنت ولی چون نفرین شده ای گرگ شدی</value>
+  </string>
+  <string key="WolfTeam">
+    <value>شریکای گرگت عبارت اند از: {0}</value>
+  </string>
+  <string key="CursedBittenToWolves">
+    <value>درسته که {0} رو خوردی ولی چون نفرین شده بود الان گرگ شده 😐</value>
+  </string>
+  <string key="WolvesEatYou">
+    <value>جقی گرگا بگات دادن 😐</value>
+  </string>
+  <string key="WolvesEatDrunk">
+    <value>اوه اوه {0} مست بود الکلش بگات داد، فردا شب نمیتونی حمله کنی باید جق بزنی</value>
+  </string>
+  <string key="GuardWolf">
+    <value>خاک تو سرت سعی کردی از یه گرگ محافظت کنی و گرگه هم بگات داد 😐</value>
+  </string>
+  <string key="GuardSaved">
+    <value>تو جون {0} رو نجات دادی</value>
+  </string>
+  <string key="GuardNoAttack">
+    <value>کسی به {0} حمله نکرد و کلا دیشب فقط داش جق میزد</value>
+  </string>
+  <string key="GuardEmptyHouse">
+    <value>رفتی جون {0} رو نجات بدی ولی خونه نبود! </value>
+  </string>
+  <string key="GuardSavedYou">
+    <value>گرگا دیشب میخواستن بگات بدن ولی فرشته نگهبان براشون لایو گذاشت ولت کردن</value>
+  </string>
+  <string key="HarlotEaten">
+    <value>دیشب [kni روستا یعنی {0} رفت خونه آقا گرگه و گرگه هم بگاش 😢 خب جندگی سحته دیگه 😃 </value>
+  </string>
+  <string key="HarlotNotHome">
+    <value>لول! {0} رفته بده، خونه نیست</value>
+  </string>
+  <string key="HarlotFuckWolf">
+    <value>رفتی خونه {0} که بهش بدی و یه حالی کرده باشین ولی زارت! گرگ بود از کون کردت بعدش هم جرت داد</value>
+  </string>
+  <string key="HarlotFuckedWolfPublic">
+    <value>دیشب جنده رفت خونه  گرگ که بده ولی گرگ بگاش داد. به احترام {0} یک دقیقه جق</value>
+  </string>
+  <string key="HarlotFuckedVictimPublic">
+    <value>خب تبریک میگم جنده یعنی {0} رفت خونه {1} و گرگا هر دوتاشونو بگا دادن!</value>
+  </string>
+  <string key="HarlotVisitNonWolf">
+    <value>از اونجایی که دیشب پیش {0} داگی دادی، معلومه که گرگ نیس وگرنه بگا رفته بودی</value>
+  </string>
+  <string key="HarlotVisitYou">
+    <value>دیشب جنده رو داگی کردی واسه همین اصن نفهمیدی کی بود</value>
+  </string>
+  <string key="DetectiveCaught">
+    <value>مچ {0} رو موقع فضولی گرفتی. {0} دیوث کاراگاهه</value>
+  </string>
+  <string key="DetectiveSnoop">
+    <value>نتیجه تحقیقات تو نشون میده که {0} چیزی نیست جز {1}</value>
+  </string>
+  <string key="HarlotShot">
+    <value>به نظر میرسه {0} شب خوبی رو پیش جنده داشته. تفنگدار انتقامشو گرفت و جنده یعنی {1} کشته شد</value>
+  </string>
+  <string key="DefaultShot">
+    <value>با شنیدن صدای تیر، روستاییا دور تفنگدار جمع میشن. جناب {0} زده {1} رو کشته {2}</value>
+  </string>
+  <string key="WolfWins">
+    <value>دیوثا گرگا برنده شدن 😐</value>
+  </string>
+  <string key="WolvesWin">
+    <value>گرگا بردن!</value>
+  </string>
+  <string key="VillageWins">
+    <value>هورا همه گرگا مردن و روستاییا برنده شدن!</value>
+  </string>
+  <string key="TannerWins">
+    <value>خاک تو سرتون! منافق رو کشتین و اون برنده شد همه بگا رفتن 😐</value>
+  </string>
+  <string key="RemainingPlayersEnd">
+    <value>بازیکن های باقی مونده عبارت اند از: </value>
+  </string>
+  <string key="CultistVotedConvert">
+    <value>نظر {0} اینه که {1} رو تبدیل کنید</value>
+  </string>
+  <string key="CultConvertCultHunter">
+    <value>خب {0} رفت که {1} رو به فرقه دعوت کنه ولی {1} شکارچی بود و بگاش داد!</value>
+  </string>
+  <string key="CultHunterKilledCultVisit">
+    <value>دیشب {0} اومد به فرقه دعوتت کنه ولی تو زدی بگاش دادی! {1} باقی مونده</value>
+  </string>
+  <string key="CultConvertYou">
+    <value>تو الان عضو فرقه هستی و هر شب با بقیه یارات باید یه نفرو به فرقه خودتون دعوت کنین</value>
+  </string>
+  <string key="CultTeam">
+    <value>فرقه گرا ها: {0}</value>
+  </string>
+  <string key="CultJoin">
+    <value>الان {0} عضو فرقه شد</value>
+  </string>
+  <string key="CultVisitEmpty">
+    <value>خب  {0} رفت {1} رو به فرقه دعوت کنه ولی خونه نبود</value>
+  </string>
+  <string key="CultWins">
+    <value>همه گرگا مردن و فقط افراد فرقه باقی موندن. فرقه گراها بردن</value>
+  </string>
+  <string key="HunterVisitDead">
+    <value>رفتی {0} رو بکشی ولی مرده بود</value>
+  </string>
+  <string key="HunterFindCultist">
+    <value>رفتی خونه {0} و دیدی داره لایو میبینه. شق کردی گرفتی بگاش دادی</value>
+  </string>
+  <string key="HunterFailedToFind">
+    <value>رفتی خونه {0} که یکی دیگه از اهالی فرقه رو بکشی ولی کسی خونه نبود</value>
+  </string>
+  <string key="WildChildToWolves">
+    <value>چون الگوی بچه وحشی یعنی {0} مرد الان {0} تبدیل شده به گرگ</value>
+  </string>
+  <string key="WildChildTransform">
+    <value>چون {0} الگوت بود و مرده الان تو گرگی و یارات عبارت اند از : {1}</value>
+  </string>
+  <string key="Villager">
+    <value>روستایی 👱</value>
+  </string>
+  <string key="Drunk">
+    <value>مست 🍻</value>
+  </string>
+  <string key="Harlot">
+    <value> جنده 💋</value>
+  </string>
+  <string key="Seer">
+    <value>پیشگو 👳</value>
+  </string>
+  <string key="Traitor">
+    <value>خایه مال 🖕</value>
+  </string>
+  <string key="GuardianAngel">
+    <value>فرشته نگهبان 👼</value>
+  </string>
+  <string key="Detective">
+    <value>کاراگاه 🕵</value>
+  </string>
+  <string key="Wolf">
+    <value>گرگینه 🐺</value>
+  </string>
+  <string key="Cursed">
+    <value>نفرین شده 😾</value>
+  </string>
+  <string key="Gunner">
+    <value>تفنگدار 🔫</value>
+  </string>
+  <string key="Tanner">
+    <value>منافق 👺</value>
+  </string>
+  <string key="Fool">
+    <value>جقی 🃏</value>
+  </string>
+  <string key="WildChild">
+    <value>وحشی 👶</value>
+  </string>
+  <string key="Beholder">
+    <value>شاهد 👁</value>
+  </string>
+  <string key="ApprenticeSeer">
+    <value>پیشگوی رزرو 🙇</value>
+  </string>
+  <string key="Cultist">
+    <value>فرقه گرا 👤</value>
+  </string>
+  <string key="CultistHunter">
+    <value>شکارچی 💂</value>
+  </string>
+  <string key="RanAway">
+    <value>در رفت</value>
+  </string>
+  <string key="Dead">
+    <value>💀 مرده</value>
+  </string>
+  <string key="Alive">
+    <value>🙂 زنده</value>
+  </string>
+  <string key="PlayersAlive">
+    <value>بازیکن های زنده</value>
+  </string>
+  <string key="Mason">
+    <value>بنّا 👷</value>
+  </string>
+  <string key="RoleInfoMason">
+    <value>تو بنایی یعنی روستایی هستی ولی اگه بناهای دیگه ای هم توی بازی باشن همدیگه رو میشناسین</value>
+  </string>
+  <string key="MasonEaten">
+    <value>  صبح شده و بنا کنار فرغونش مرده  -- {0}</value>
+  </string>
+  <string key="MasonTeam">
+    <value>  بناها عبارت اند از: {0}</value>
+  </string>
+  <string key="CultTargetDead">
+    <value>عضو جدید فرقه رفت خونه {0} که به راه راست هدایتش کنه ولی دید کشته شده</value>
+  </string>
+  <string key="GuardBlockedWolf">
+    <value>دیشب گرگا رفتن خونه {0} که بگاش بدن ولی فرشته نگهبان براشون لایو گذاشت</value>
+  </string>
+  <string key="CultUnableToConvert">
+    <value>دیشب {0} رو فرستادین که {1} رو به فرقه اضافه کنه ولی قبول نکرد</value>
+  </string>
+  <string key="NameExists">
+    <value>جناب {0} @{1} یه بازیکن هم اسم تو توی بازیه، اسمتو عوض کن تا بتونی وارد بازی بشی</value>
+  </string>
+  <string key="HarlotDiscoverCult">
+    <value>دیشب که رفتی خونه {0} دیدی که داره عبادت میکنه!</value>
+  </string>
+  <string key="Was">
+    <value>چیزی نبود جز یک</value>
+  </string>
+  <string key="GenericDeathNoReveal">
+    <value>دیشب {0} کشته شد</value>
+  </string>
+  <string key="MasonConverted">
+    <value>عجیبه! {0} امروز نیومد سر بنایی احتمالا رفته یه جا دیگه داره جق میزنه... اما دیگه بنا نیست</value>
+  </string>
+  <string key="FleeDisabled">
+    <value>دیوث نمیتونی در بری</value>
+  </string>
+  <string key="IsDead">
+    <value>مرده</value>
+  </string>
+  <string key="AdminAdded">
+    <value>خب {0} به لیست ادمینها اضافه شد. /config رو بزن تا وارد تنظیمات بشی</value>
+  </string>
+  <string key="AlreadyInGame">
+    <value>دیوث تو بازی هستی ({0})</value>
+  </string>
+  <string key="MultipleGames">
+    <value>گروه چند تا بازی رو با هم شروع کرده، سیاهی لشکرا بگا میرن</value>
+  </string>
+  <string key="GroupQueue">
+    <value>گروهتون تو صفه. رتبه: {0} / {1}</value>
+  </string>
+  <string key="MaintBreak">
+    <value>ببخشید من در حال تعمیر هستم. زود برمیگردم. \nمنتظر {0} بازی هستم تا تموم بشن...\nبرای اطلاعات بیشتر به  @greywolfdev مراجعه کنید</value>
+  </string>
+  <string key="MaxGames">
+    <value>عذر میخوام حداکثر بازیکنا عضو شدن ({0}).  \nرتبه در صف:  {1} / {1}</value>
+  </string>
+  <string key="SkipQueue">
+    <value>گروه {0} گروه برگزیدس و از صف خارج میشه</value>
+  </string>
+  <string key="NoGame">
+    <value>بازی ای در جریان نیست. با زدن /startgame یا /startchaos یه بازی رو شروع کن</value>
+  </string>
+  <string key="GroupAdminOnly">
+    <value>این دستور مخصوص ادمینه</value>
+  </string>
+  <string key="ShuttingDown">
+    <value>این بازی که تموم بشه واسه تعمیرات از دسترس خارج میشم ببخشید</value>
+  </string>
+  <string key="ShuttingDownUpdate">
+    <value>Aبعد از این بازی واسه آپدیت، از دسترس خارج میشم</value>
+  </string>
+  <string key="NullIdAdmin">
+    <value>مطمئنی درست ریپلای کردی؟</value>
+  </string>
+  <string key="AlreadyAdmin">
+    <value>{0} همین الانش هم ادمینه</value>
+  </string>
+  <string key="NotAdmin">
+    <value>{0} که ادمین نیست</value>
+  </string>
+  <string key="AdminRemoved">
+    <value>{0} از لیست ادمینا خارج شد</value>
+  </string>
+  <string key="LanguageSet">
+    <value>زبان بازی به {0} تغییر کرد</value>
+  </string>
+  <string key="NoSeer">
+    <value>پیشگو نداریم 😐</value>
+  </string>
+  <string key="TimesUp">
+    <value>وقت تموم شد!</value>
+  </string>
+  <string key="RoleInfoCupid">
+    <value>تو الهه عشقی! تیرتو بزن تو قلب دو نفر که عاشق همدیگه بشن! اگه یکی بمیره اون یکی اینقدر جق میزنه که میمیره</value>
+  </string>
+  <string key="RoleInfoDoppelganger">
+    <value>تو همزادی! یه بازیکن رو انتخاب کن، وقتی اون بمیره نقش اون به تو می رسه</value>
+  </string>
+  <string key="RoleInfoHunter">
+    <value>تو کلانتر روستا هستی. اگه کشته بشی میتونی یه نفر دیگه رو هم بگا بدی.
+اگه گرگا بخورنت میتونی یه گرگینه رو به کشتن بدی ولی حق انتخاب نداری</value>
+  </string>
+  <string key="RoleInfoSerialKiller">
+    <value>تو قاتل جقی هستی. هر شب یه نفرو میکشی و کونشو به کلکسیونت اضافه میکنی. هدف تو اینه که همه رو بکشی!</value>
+  </string>
+  <string key="HunterLynchedChoice">
+    <value>روستاییای احمق تصمیم گرفتن اعدامت کنن کلانتر جان! ولی تو میتونی قبل از مردنت یه نفر دیگه رو هم بکشی. کیو میخوای بکشی؟</value>
+  </string>
+  <string key="HunterNoChoiceLynched">
+    <value>کلانتر عزیزمون یعنی {0} میتونست یه نفر دیگه رو هم بکشه ولی وجدانش بهش اجازه نداد و مظلومانه اعدام شد</value>
+  </string>
+  <string key="HunterSkipChoiceLynched">
+    <value>کلانتر لحظاتی قبل از اعدامش اسلحشو در آورد که یه گرگو بکشه ولی مطمئن نبود کیو بکشه، واسه همین شلیک نکرد. روحت در آرامش باشه {0}</value>
+  </string>
+  <string key="HunterKilledFinalLynched">
+    <value>کلانتر یعنی {0} لحظاتی قبل از مرگش اسلحه رو درآورد و به {1} شلیک کرد به امید اینکه یه گرگ رو هم با خودش کشته باشه. {2}</value>
+  </string>
+  <string key="HunterShotChoice">
+    <value>تفنگدار بهت شلیک کرده، داری میمیری سریع یه نفرو انتخاب کن که بکشی</value>
+  </string>
+  <string key="HunterNoChoiceShot">
+    <value>انقدر تیری که به {0} بهش بد اصابت کرد که حتی وقت نکرد تفنگشو برداره</value>
+  </string>
+  <string key="HunterSkipChoiceShot">
+    <value>تیری که {0} اصابت کرد از پا درش آورد ولی میتونست به یه نفر شلیک کنه و نکرد</value>
+  </string>
+  <string key="HunterKilledFinalShot">
+    <value>کلانتر یعنی {0} آخرین لحظه تفنگشو در آورد و {1} رو کشت. {2}</value>
+  </string>
+  <string key="HunterShotWolfMulti">
+    <value>گرگا به کلانتر حمله کردن ولی کلانتر آخرین لحظات عمرش تونست با یه گلوله {0} رو که یه گرگ بود از پا در بیاره</value>
+  </string>
+  <string key="HunterShotWolf">
+    <value>گرگا به کلانتر حمله کردن ولی کلانتر اسلحشو در آورد و یکی از گرگا یعنی {0} رو کشت</value>
+  </string>
+  <string key="SerialKillerKilledWolf">
+    <value>گرگا داشتن ریلکس میرفتن که حمله کنن ولی یه قاتل روانی بهشون حمله کرد و یکی از یاراشون یعنی {0} رو کشت</value>
+  </string>
+  <string key="DefaultKilled">
+    <value>صبح روز بعد اعضای روستا بدن تیکه تیکه شده ی {0} رو دیدن که روی زمین افتاده. قاتل زنجیره ای بازم به یه نفر حمله کرده {1}</value>
+  </string>
+  <string key="GuardBlockedKiller">
+    <value>رفتی {0} رو به قتل برسونی ولی فرشته نگهبان جلوتو گرفت</value>
+  </string>
+  <string key="CultConvertHunter">
+    <value>فرقه گرای عزیز یعنی {0} رفت که {1} رو به دینش دعوت کنه ولی {1} کلانتر بود و با تفنگش زد {0} رو کشت</value>
+  </string>
+  <string key="CultConvertSerialKiller">
+    <value>فرقه گرای کیری  {0} اشتباهی قاتل کسکش رو دعوت کرد  {1}, و باعث شد  {0} به صورت خشن باهاش سکس کنه و بدنشو تیکه تیکه کنه و بگا دادش {0} قاعدتا گاییده شده و مرده ....</value>
+    <value>{0} کسخل رفت خونه این {1}که دعوتش کنه ولی متاسفانه هرجفتشون بگا رفتن بیچاره ها {1} چاقوشو مثل کیرش کرد توی بدنش به راحتی  {0}بیچاره گاییدش و بگا رفت طرفش و اون الان {0} مرده </value>
+  </string>
+  <string key="GuardKiller">
+    <value>خاک تو سرت احمق! رفتی قاتل زنجیره ای رو نجات بدی ولی زد کشتت</value>
+  </string>
+  <string key="HarlotFuckKiller">
+    <value>رفتی خونه {0} که یه حالی بهش بدی ولی وسط کارای خاک بر سری یه چاقو در آورد و کشتت. بعدشم یو ها ها ها ها خندید</value>
+  </string>
+  <string key="HarlotFuckKillerPublic">
+    <value>پیرزن زشت {0} رفت خونه قاتل زنجیره ای</value>
+  </string>
+  <string key="DGToMason">
+    <value>همزادت یعنی {0} هم مثل خودت بنا شد</value>
+  </string>
+  <string key="DGTransformToMason">
+    <value>خب {0} همزادت بود و مرد. چون اون بنا بود تو هم بنا شدی و بقیه بناها عبارت اند از: {1}</value>
+  </string>
+  <string key="DGToCult">
+    <value>همزاد، یعنی {0} هم مثل خودت فرقه گرا شد</value>
+  </string>
+  <string key="DGTransformToCult">
+    <value>همزادت یعنی {0} مرد و چون فرقه گرا بود تو هم فرقه گرا شدی. بقیه فرقه گراها عبارت اند از: {1}</value>
+  </string>
+  <string key="DGToWolf">
+    <value>همزاد، یعنی {0} هم مثل تو گرگ شد</value>
+  </string>
+  <string key="DGTransformToWolf">
+    <value>چون همزادت {0} یه گرگ بود الان که مرده تو هم گرگ شدی. هم تیمیات عبارت اند از: {1}</value>
+  </string>
+  <string key="SerialKillerWins">
+    <value>فقط قاتل جقی موند و کون همتون رو به کلکسونش اضافه کرد و برنده شد</value>
+  </string>
+  <string key="AskKill">
+    <value>کیو میخوای امشب بکشی؟</value>
+  </string>
+  <string key="LoverDied">
+    <value>با مرگ {0} عشق ابدیش یعنی {1} رفت Pornhub و اینقدر جق زد که مرد. {2}</value>
+  </string>
+  <string key="AskDoppelganger">
+    <value>میخوای همزاد کی بشی؟ اگه بمیره تو نقششو بر عهده میگیری</value>
+  </string>
+  <string key="AskCupid1">
+    <value>کیا رو میخوای عاشق همدیگه بکنی؟ نفر اول رو انتخاب کن</value>
+  </string>
+  <string key="AskCupid2">
+    <value>کیا رو میخوای عاشق همدیگه بکنی؟ نفر دوم رو انتخاب کن</value>
+  </string>
+  <string key="Hunter">
+    <value>کلانتر👮</value>
+  </string>
+  <string key="Cupid">
+    <value>الهه عشق💘</value>
+  </string>
+  <string key="SerialKiller">
+    <value>🔪قاتل جقی</value>
+  </string>
+  <string key="Doppelgänger">
+    <value>همزاد🎭</value>
+  </string>
+  <string key="CupidChosen">
+    <value>تو عاشق این کسکش شدی  {0}یادت باشه اگر بگا بره توهم باهاش بگا میری مواظب باش کیری ...</value>
+    <value>تیر عاشقی زد کونتو بگا داد !تو عاشق این شدی {0}! اگر بمیره که توهم باهاش گاییده میشی ولی اگر زنده بمونه باهم سکس میکنید و همیشه باهمید .</value>
+  </string>
+  <string key="NewWCRoleModel">
+    <value>تو بچه وحشی ای و الگوت کسی نیست جز {0}</value>
+  </string>
+  <string key="LoversWin">
+    <value>عاشقا برنده شدن</value>
+  </string>
+  <string key="HunterKilledVisiter">
+    <value>خب دیشب {0} رف خونه کلانتر فضولی کنه. کلانتر هم دخلشو آورد. {1}</value>
+  </string>
+  <string key="CultAttempt">
+    <value>یه فرقه گرا دیشب میخواست تو رو هم فرقه گرا کنه ولی داشتی جق میزدی و گولشو نخوردی</value>
+  </string>
+  <string key="AlreadyOnWaitList">
+    <value>تو که تو لیست انتظار گروه {0} هستی گل من</value>
+  </string>
+  <string key="AddedToWaitList">
+    <value>خب تو به لیست انتظار گروه {0} اضافه شدی. به محض اینکه یه بازی جدید ساخته بشه بهت پی ام میدم.</value>
+  </string>
+  <string key="NotifyNewGame">
+    <value>گشاد یه بازی جدید تو {0} شروع شده. بدو جوین رو بزن</value>
+  </string>
+  <string key="SerialKillerWinsOverpower">
+    <value>صبح شد, و دو جقی باقی مونده به حموم عمومی روستا رفتن.  {0} یه نگاه به {1} کرد, لبخندی زد و یه گلنار در اورد, و {1} رو بگا داد.</value>
+  </string>
+  <string key="NoWinner" isgif="true">
+    <value>همه بگا رفتن....  هیچ جقی تو حموم عمومی نیست.  این دور هیچ برنده ای نداشت, به جر گلنارها...</value>
+  </string>
+  <string key="SKHunterEnd">
+    <value>خورشید طلوع کرد, {0} و {1} به دلحل روستا رفتن.  {0} کیرشو در اورد, و پرید روی {1}. {1} همینطور که داش بگا میرفتن تفنگشو در اورد و شلیک کرد به صورت {0}, {0} کیرشو تا ته کرد تو کون {1}.  هر دوی انها بهگا رفتن, دیگه جقی نمونده, برنده ای وجود نداره...</value>
+  </string>
+  <string key="RoleModelChosen">
+    <value>خاک تو سرت نتونستی انتخاب کنی. ربات برات انتخاب کرد: {0}</value>
+  </string>
+  <string key="Won">
+    <value>برنده</value>
+  </string>
+  <string key="Lost">
+    <value>بازنده</value>
+  </string>
+  <string key="IdleCount">
+    <value>از اونجایی که {0} به مدت {1} روز جق نزد بگا رفت, باشد که جق بزنید.</value>
+  </string>
+  <string key="AboutVG">
+    <value>تو یه روستایی جقی هستی که فقط جق میزنه و به درد داگی هم نمی خوری</value>
+  </string>
+  <string key="AboutSeer">
+    <value>تو پیشگو هستی. هر شب یه نفرو ازم بپرس تا بگم نقشش چیه</value>
+  </string>
+  <string key="AboutWw">
+    <value>تو الان یه گرگه جقی هستی! هر شب یه نفرو بخور</value>
+  </string>
+  <string key="AboutHarlot">
+    <value>ژووون تو جنده ایی😍😍 هر شب میتونی بری خونه یه نفر حال کنی. اگه روستایی باشه که خوش میگذرونین ولی اگه گرگ باشه جرت میده و میخورتت. اگه گرگ خونه اون روستایی باشه باز جزت میده بعد هردوتونو می خوره 😐</value>
+  </string>
+  <string key="AboutDrunk">
+    <value>تو یه جقیه الکلی هستی، مثل یه روستایی هستی ولی اگه گرگ بخورتت شب بگا می ره رو نمی تونه کسی رو بکشه</value>
+  </string>
+  <string key="AboutCursed">
+    <value>تو یه روستایی جقی هستی که نفرین شده ولی اگه گرگ بیاد بخورتت تو یه گرگ می شی دیوث</value>
+  </string>
+  <string key="AboutTraitor">
+    <value>خایه مال جقی دیوث, اگه بتونی اینقدر زنده بمونی که همه گرگا بگا برن تو گرگ میشی</value>
+  </string>
+  <string key="AboutGA">
+    <value>تو فرشته نگهبان سکسی هستی, هرشب می تونی بری از یکی محافظت کنی, اگه گرگ باشه شاید شق کنه و بگات بده</value>
+  </string>
+  <string key="AboutDetective">
+    <value>تو گاراگاهی هر شب می تونی در مورد یه نفر تحقیق کنی ولی 40% ممکنه که لو بری</value>
+  </string>
+  <string key="AboutGunner">
+    <value>تو تنفگدار هستی, فقط 2 تا گلوله داری اگه کسی رو بکشی بقیه می فهمن, پس مواظب باش کیو می کشی جقی</value>
+  </string>
+  <string key="AboutTanner">
+    <value>تو منافقی که اعدام بشی برنده میشی دیوث</value>
+  </string>
+  <string key="AboutFool">
+    <value>تو احمقی بهت پیشگو می گیم, وقتی نقش یکی رو بپرسی بهت یه چرتو پرتی می گیم</value>
+  </string>
+  <string key="AboutCult">
+    <value>یه فرقه گرا, تو باید همه بازیکنای زنده رو به فرقه ات بیاری تا برنده بشی</value>
+  </string>
+  <string key="AboutCH">
+    <value>تو شکارچی هستی کارت اینه که فرقه گرا هارو بگا بدی هر شب می تونی یه نفر رو شکار کنی</value>
+  </string>
+  <string key="AboutWC">
+    <value>اول بازی یه جقی رو به عنوان الگوی جقت انتخاب می کنی اگه اون بمیره تو گرگ میشی</value>
+  </string>
+  <string key="AboutAppS">
+    <value>الان یک روستایی هستی که جق می زنه ولی اگه پیشگو بگیره تو جاشو می گیری</value>
+  </string>
+  <string key="AboutBH">
+    <value>تو می تونی بفهمی پیشگوی واقعی کی هست</value>
+  </string>
+  <string key="AboutMason">
+    <value>بنا همون روستایی هست ولی اگه بنای دیگه هم باشه می فهمه</value>
+  </string>
+  <string key="AboutDG">
+    <value>یه همزاد یکی رو انتخاب می کنی اگه اون بمیره تو نقشش رو میگیری</value>
+  </string>
+  <string key="AboutCupid">
+    <value>فرشته عشق 2 نفر رو انتخاب می کنی و او</value>
+  </string>
+  <string key="AboutHunter">
+    <value>کلانتر روستایی که همه مردمش جقی هستن, اگه بمیری می تونی یکی دیگه رو هم بکشی ولی اگه گرگ باشه شانست کمه</value>
+  </string>
+  <string key="AboutSK">
+    <value>قاتلی که جقیه, تو باید همه کسایی که زنده هستن رو بکشی و کون اونا رو به کلکسونت اضافه کنی, اگه با یه گرگ بمونی برنده می شی</value>
+  </string>
+  <string key="AboutPara">
+    <value>سازنده این بات....😐</value>
+  </string>
+  <string key="EndTime">
+    <value>مدت بازی: {0}</value>
+  </string>
+  <string key="Day">
+    <value>روز {0}</value>
+  </string>
+  <string key="NodeShutsDown">
+    <value>کونیا هرچی گیر میارید نزنید ریدید به ربات,</value>
+  </string>
+  <string key="SentPrivate">
+    <value>گشاد پی وی چک کن</value>
+  </string>
+  <string key="StartPM">
+    <value>جقی یه پیام بفرست: @werewolfbot</value>
+  </string>
+  <string key="PMTrue">
+    <value>خو الان می تونیم باهم زر بزنیم.</value>
+  </string>
+  <string key="MustReplySmite">
+    <value>کشخل باید یکیو ریپلای کنی</value>
+  </string>
+  <string key="WhatToDo">
+    <value>چه گهی می خواهی بخوری؟</value>
+  </string>
+  <string key="JoinFromGroup">
+    <value>کسخل باید تو گروه جوین بزنی</value>
+  </string>
+  <string key="StartFromGroup">
+    <value>کسخل باید تو گروه استارت بزنی</value>
+  </string>
+  <string key="PingInfo">
+    <value>تعداد کس شعر هاتون در ثانیه : {0}\nسرعت کسشعرت در ثانیه : {1}</value>
+  </string>
+  <string key="WhatLang">
+    <value>چه زبانی میخواهی؟\nالان: {0}</value>
+  </string>
+  <string key="WhatVariant">
+    <value>چه نوع ترجمه ای می خواهی؟\nالان: {0}</value>
+  </string>
+  <string key="LangSet">
+    <value>زبان به {0} تغییر کرد</value>
+  </string>
+  <string key="GetLang">
+    <value>فایل کدوم زبانو می خواهی؟(اسکی نری)</value>
+  </string>
+  <string key="NoNodes">
+    <value>سرور ریده برو جق بزن بعدا بیا</value>
+  </string>
+  <string key="GroupCommandOnly">
+    <value>کسخل این کامند باید تو گروه باشه</value>
+  </string>
+  <string key="NotGlobalAdmin">
+    <value>جقی تو که ادمین ربات نیسی</value>
+  </string>
+  <string key="NotPara">
+    <value>کونی تو پارا جون نیسی</value>
+  </string>
+  <string key="Yes">
+    <value>اره</value>
+  </string>
+  <string key="No">
+    <value>نه</value>
+  </string>
+  <string key="Allow">
+    <value>فعال</value>
+  </string>
+  <string key="Disallow">
+    <value>غیر فعال</value>
+  </string>
+  <string key="Show">
+    <value>نشون بده</value>
+  </string>
+  <string key="Hide">
+    <value>نشون نده</value>
+  </string>
+  <string key="NormalOnly">
+    <value>فقط نورمتل</value>
+  </string>
+  <string key="ChaosOnly">
+    <value>فقط اشوب</value>
+  </string>
+  <string key="PlayerChoice">
+    <value>هر گهی پلیر خاس</value>
+  </string>
+  <string key="ShowNone">
+    <value>کلا نشون نده</value>
+  </string>
+  <string key="ShowLiving">
+    <value>فقط کسایی که زنده</value>
+  </string>
+  <string key="ShowAll">
+    <value>همه جقیا رو نشون بده</value>
+  </string>
+  <string key="Cancel">
+    <value>کنسل</value>
+  </string>
+  <string key="AllowFleeQ">
+    <value>این جقیا می تونن در برن؟\n الان: {0}\n اینا جقین قبل بازی در میرن بپا</value>
+  </string>
+  <string key="AllowFleeA">
+    <value>جقیا می تونن یهو وسط بازی در برن؟ {0}</value>
+  </string>
+  <string key="MaxPlayersQ">
+    <value>حداکثر چندتا جقی جوین بدن؟\nالان: {0}</value>
+  </string>
+  <string key="MaxPlayersA">
+    <value>حداکثر جقیا به {0} تغییر یافت</value>
+  </string>
+  <string key="ShowRolesDeathQ">
+    <value>این جقیا که مردن نقشو بگم؟\nالان: {0}</value>
+  </string>
+  <string key="ShowRolesDeathA">
+    <value>جقیا مردن نقششون لو میره؟ {0}</value>
+  </string>
+  <string key="GameModeQ">
+    <value>حالت بازی چی باشه؟\nالان: {0}</value>
+  </string>
+  <string key="GameModeA">
+    <value>حالت بازی به {0} تغییر کرد</value>
+  </string>
+  <string key="ShowRolesEndQ">
+    <value>اخر بازی نقشا رو چجوری بگم؟\nالان: {0}</value>
+  </string>
+  <string key="ShowRolesEndA">
+    <value>نمایش نقشا اخر بازی تغییر داده شد به: {0}</value>
+  </string>
+  <string key="SetDayTimeQ">
+    <value>هر روز چند ثانیه باشه؟\nاگه جقیا خیلی باشن حداقل 60 ثانیه اضافه میشه.  عادی: {0}\nالان: {1}</value>
+  </string>
+  <string key="SetDayTimeA">
+    <value>زمان هر روز به {0} ثانیه تغییر کرد</value>
+  </string>
+  <string key="SetNightTimeQ">
+    <value>هر شب چند ثانیه باشه؟ \nبرا جق وقت بزار \nعادی: {0}\nالان:{1}</value>
+  </string>
+  <string key="SetNightTimeA">
+    <value>هرشب به {0} ثانیه تغییر کرد</value>
+  </string>
+  <string key="SetLynchTimeQ">
+    <value>برا اعدام چقدر وقت بدیم؟ عادی: {0}\nالان:{1}</value>
+  </string>
+  <string key="SetLynchTimeA">
+    <value>زمان اعدام به {0} ثانیه تغییر کرد</value>
+  </string>
+  <string key="AllowFoolQ">
+    <value>تو بازی جقی(احمق) باشه؟\nالان: {0}</value>
+  </string>
+  <string key="AllowFoolA">
+    <value>نقش جقی(احمق): {0}</value>
+  </string>
+  <string key="AllowTannerQ">
+    <value>تو بازی منافق داشته باشیم؟\nالان: {0}</value>
+  </string>
+  <string key="AllowTannerA">
+    <value>نقش منافق: {0}</value>
+  </string>
+  <string key="AllowCultQ">
+    <value>فرقه گرا تو بازی باشه؟\nالان: {0}</value>
+  </string>
+  <string key="AllowCultA">
+    <value>نقش فرقه گرا: {0}</value>
+  </string>
+  <string key="ThankYou">
+    <value>دهنت, جق خوبی داشته باشی</value>
+  </string>
+  <string key="WhatLangGroup">
+    <value>گروه با چه زبانی می خوای؟</value>
+  </string>
+  <string key="HereIsList">
+    <value>گروه های فعال {0}:</value>
+  </string>
+  <string key="Members">
+    <value>ممبر</value>
+  </string>
+  <string key="StartMe">
+    <value>کسخل استارت کن تا بتونیم زر بزنیم</value>
+  </string>
+  <string key="PlayerNoPM">
+    <value>اینجور که پیداس {0} گشادیش شده باتو استارت کنه، پس از بازی حذف میشه😊🖕</value>
+  </string>
+  <string key="LatestList">
+    <value>گشاد لیست بازیکنا اینجاس</value>
+  </string>
+  <string key="UnableToGetList">
+    <value>عدم موفقیت در دریافت لیست بازیکن ها</value>
+  </string>
+  <string key="YouJoined">
+    <value>دیوث با موفقیت وارد بازی تو گروه {0} شدی!</value>
+  </string>
+  <string key="Ping2">
+    <value>زمان ارسال پیام پینگ: {0}</value>
+  </string>
+  <string key="RoleInfoMayor">
+    <value>تو کدخدایی🎖، به همه ی اهالیه روستا دادی و وقتی میخوای رای بده بجای پولات میذارن دو بار رای بدی</value>
+  </string>
+  <string key="RoleInfoPrince">
+    <value>تو شاهزاده ای👑، وقتی شهروندا میان بندازنت بیرون بخاطر اینکه به همه کون دادی و از محبوبیت بالایی برخورداری اعدام نمیشی ولی  دفعات بعدی اعدامت میکنن</value>
+  </string>
+  <string key="RoleInfoClumsyGuy">
+    <value>توپسرگیجی🤕، تو کسخل اینقد جق  میزنی حتی بات هم قبولت نداره و ممکنه50%مواقع رایت رو عوض کنه</value>
+  </string>
+  <string key="RoleInfoSorcerer">
+    <value>تو جادوگری🔮، توی دیوث با گرگایی و دنباله پیشگو میگردی که بری به گرگا گزارش بدی تا گرگا دیگه کونش بذارن</value>
+  </string>
+  <string key="RoleInfoBlacksmith">
+    <value>تو آهنگری🛠، تو خیلی کسکشی هرشب میتونی گرگارو کیر کنی و نذاری به روستا حمله کنن ولی همه میفهمن خود الدنگتی</value>
+  </string>
+  <string key="RoleInfoAlphaWolf">
+    <value>تو آلفا گرگی⚡️، جانی سینز گرگایی و به هر روستایی حمله کنی ممکنه 20%از کونش خوشت بیادو بکنیش و به عنوان گرگ قبولش کنی</value>
+  </string>
+  <string key="RoleInfoWolfCub">
+    <value>تو توله گرگی🐶، بکشنت گرگا از دست روستاییا اعصبانی میشن و شب بعدش دو تا روستاییو به شصت روش سامورایی میگان</value>
+  </string>
+  <string key="PrinceLynched">
+    <value>مردم خواستن {0} رو بکشن ولی {0} گفت "چرا میخواین منو بکشین؟! من همون کونی هستم که به همتون دادم!" مردمم دلشون براش سوخت و امشب از اعدامش دست کشیدن!</value>
+  </string>
+  <string key="SorcererOther">
+    <value>خب تو {0} رو بررسی کردی، نه گرگه نه پیشگو! دیگه کاریت نباشه نقشش چیه🖕</value>
+  </string>
+  <string key="MayorReveal">
+    <value>خب {0} اعلام کرد همون کدخدای کونی هست که به هموتون داده! از این به بعد به جای هزینه پولش بهش اجازه میدیم هر رایش دوبار حساب بشه!</value>
+  </string>
+  <string key="AskMayor">
+    <value>جنده اگه میخوای به همه اعلام کنی شهردار هستی و رای هات 2 تا حساب بشه روی ((آشکار سازی)) کلیک کن!</value>
+  </string>
+  <string key="Reveal">
+    <value>آشکار سازی</value>
+  </string>
+  <string key="SpreadDust">
+    <value>کسکش دوست داری امشب تو هوا نقره پخش کنی تا گرگا نتونن حمله کنن؟!</value>
+  </string>
+  <string key="BlacksmithSpreadSilver">
+    <value>این کسکش {0} آهنگره و تو هوا نقره پخش کرده، گرگا امشب نمیتونن کونتون بذارن راحت باشین، خودتون کون همدیگرو بذارین😂</value>
+  </string>
+  <string key="Mayor">
+    <value>کدخدا🎖</value>
+  </string>
+  <string key="Prince">
+    <value>شاهزاده👑</value>
+  </string>
+  <string key="Sorcerer">
+    <value>جادوگر🔮</value>
+  </string>
+  <string key="ClumsyGuy">
+    <value>پسرگیج🤕</value>
+  </string>
+  <string key="Blacksmith">
+    <value>آهنگر🛠</value>
+  </string>
+  <string key="AlphaWolf">
+    <value>آلفا گرگ⚡️</value>
+  </string>
+  <string key="WolfCub">
+    <value>توله گرگ🐶 </value>
+  </string>
+  <string key="PlayerBittenWolves">
+    <value>گرگا به {0} حمله کردن ولی {1} جلوشون رو به عنوان آلفا گرگ گرفت، {1} از کونت خوشش اومده و میخواد تورو گرگ کنه!</value>
+  </string>
+  <string key="PlayerBitten">
+    <value>گرگا خواستن بخورنت، ولی آلفا گرگ جلوشون رو گرفت، آلفا گرگ از کونت خوشش اومده و میخواد هرشب یه حالی باهات بکنه برای همین از فردا شب تو هم گرگ میشی!</value>
+  </string>
+  <string key="BittenTurned">
+    <value>شب فرارسده و احساس کردی داره کیرت داره بزرگ میشه و از همه جات پشم در میاد! تبریک میگم تو الان یه گرگی!</value>
+  </string>
+  <string key="AboutMayor">
+    <value>این یکی به همه ی اهالیه روستا داده و وقتی میخواد رای بده بجای پولاش میذارن دو بار رای بده</value>
+  </string>
+  <string key="AboutPrince">
+    <value>وقتی شهروندا میان بندازنش بیرون بخاطر اینکه به همه کون داده و از محبوبیت بالایی برخورداره تبعید نمیشه ولی  دفعات بعد میشه</value>
+  </string>
+  <string key="AboutSorcerer">
+    <value>این دیوث با گرگاس و دنباله پیشگو میگرده که بره به گرگا گزارش بده تا گرگا دیگه کونش نزارن</value>
+  </string>
+  <string key="AboutClumsy">
+    <value>این کسخل اینقد جق  میزنه حتی بات هم قبولش نداره و ممکنه50%مواقع رایشو عوض کنه</value>
+  </string>
+  <string key="AboutBlacksmith">
+    <value>این یارو خیلی کسکشه هرشب میتونه گرگارو کیر کنه و نذاره به روستا حمله کنن ولی همه میفهمن خود الدنگشه</value>
+  </string>
+  <string key="AboutAlphaWolf">
+    <value>جانی گرگاس و به هر روستایی حمله کنه ممکنه 20%از کونش خوشش بیادو بکنتش و به عنوان گرگ قبولش کنه</value>
+  </string>
+  <string key="AboutWolfCub">
+    <value>این جنده ی گرگا بود اگه روستاییا بکشنش گرگا از دست روستاییا اعصبانی میشن و شب بعدش دو تا روستاییو به شصت روش سامورایی میگان</value>
+  </string>
+  <string key="DGTransformToAlpha">
+    <value>خب دیوث شانس باهات یار بوده {0} مرده، این {0} نقشش آلفا گرگ بوده و حالا که مرده تو شدی آلفا گرگ هم تیمی هات عبارت اند از: {1}</value>
+  </string>
+  <string key="DGTransformToWolfCub">
+    <value>کسکش {0} مرده، الان دیگه تو توله گرگی! هم تیمی هات عبارت اند از: {1}</value>
+  </string>
+  <string key="VillageTeam">
+    <value>گروه روستایی</value>
+  </string>
+  <string key="NeutralTeam">
+    <value>گروه بی طرف</value>
+  </string>
+  <string key="SerialKillerTeam">
+    <value>گروه قاتل زنجیره ای</value>
+  </string>
+  <string key="CultTeam">
+    <value>گروه احمق</value>
+  </string>
+  <string key="TannerTeam">
+    <value>گروه منافق</value>
+  </string>
+  <string key="VillageTeamEnd">
+    <value>گروه روستایی</value>
+  </string>
+  <string key="NeutralTeamEnd">
+    <value>گروه بی طرف</value>
+  </string>
+  <string key="WolfTeamEnd">
+    <value>گروه گرگ</value>
+  </string>
+  <string key="SerialKillerTeamEnd">
+    <value>گروه قاتل زنجیره ای</value>
+  </string>
+  <string key="CultTeamEnd">
+    <value>گروه احمق</value>
+  </string>
+  <string key="TannerTeamEnd">
+    <value>گروه منافق</value>
+  </string>
+  <string key="CultConvertWolf">
+    <value>فرقه گرا های جقی {0} رو فرستادن که {1} رو به فرقه دعوت کنه ولی میبینن {0} در حال جق زدن از پنجره پرت میشه بیرون، فرقه گرا ها بخاطر این اتفاق یه دقیقه جق میزنن😐 {0} جق مرگ شده</value>
+  </string>
+  <string key="HarlotFuckedKilledPublic">
+    <value> جنده{0} میره خونه {1} که یه سکس خوب رو با هم داشته باشن ولی {1} جقیه، {0} به خودش ریده، {1} جقشو میزنه بعد {0} رو به قتل میرسونه و جنازشو به کلکسیونش اضاف میکنه </value>
+  </string>
+  <string key="ApprenticeSeerEaten">
+    <value>صبح روز بعد روستایی ها درکنار دریاچه یک گلنار پیدا میکنند! کسی نمیدونه این گلنار مال کیه! روستایی ها اطراف دریاچه رو میگردن و بالاخره {0} (پیشگو رزرو🙇) رو پیدا میکنن که از ماتحت به درخت اویزون شده.</value>
+  </string>
+  <string key="BlacksmithKilled">
+    <value>- چهرش شبیه آهنگره🤔
+- آره😞
+متاسفانه دیشب {0} کسکش اعظم جناب اهنگر  توسط قاتل جقی در اصطبل  به قتل رسید..!</value>
+  </string>
+  <string key="CultistKilled">
+    <value> دیشب قاتل زنجیره ای به حرمسرای فرقه حمله کرد و {0} را کشت</value>
+  </string>
+  <string key="CupidKilled">
+    <value>صبح روز بعد روستایی ها جنازه {0} رو پیدا کردن! دیگه توی روستا خبری از عشق نخواهد بود! الهه عشق مرده!</value>
+  </string>
+  <string key="DrunkKilled">
+    <value>دیگه خبری از بوی الکل توی روستا نیست! دیگه یه آدم مست توی روستا نیست که از صبح تا شب عرق بخوره! دیشب {0} به قتل رسید😞</value>
+  </string>
+  <string key="GuardianAngelKilled">
+    <value>دیشب {0} از کسی محافظت نکرد و توی خونه خودش موند با این عقیده که قاتل زنجیره ای به کسی حمله نمیکنه! اما قاتل زنجیره ای دیشب به خونه {0} رفت و کشتش! </value>
+  </string>
+  <string key="GunnerKilled">
+    <value>تفنگدار {0} دیشب توی تخت خودش به قتل رسید! روستایی ها به وحشت افتادن!</value>
+  </string>
+  <string key="MayorKilled">
+    <value>جنازه کدخدا {0} توی دفتر کارش درحالی که با چاقو به دیوار سنجاق شده بود پیدا شد! قاتل زنجیره ای باز هم یه روستایی رو کشته!</value>
+  </string>
+  <string key="PrinceKilled">
+    <value>تمام روستا پر شده از گارد شاهنشاهی! شاهزاده {0} دیشب به قتل رسیده!</value>
+  </string>
+  <string key="SeerKilled">
+    <value>صبح روز بعد روستایی ها به خونه {0} میرن که از پیشگویی های شب قبلش مطلع بشن اما به پای راست پیشگو برمیخورن! قاتل زنجیره ای جنازه پیشگو رو به کلکسیونش اضاف کرده!</value>
+  </string>
+  <string key="SorcererEaten">
+    <value>دیشب صدای زوزه گرگ ها آرامش رو از روستا گرفته بود! و روستاییا نمیتونستن جقشون رو بزنن، گرگ های جقی دیشب به {0} حمله کردن! جادوگر مرده😰</value>
+  </string>
+  <string key="WildChildEaten">
+    <value>گرگ ها دیشب بعد از جق به {0} حمله کردن و جلوی خونش کشتنش، بچه وحشی در حال سوپر دیدن مرده!</value>
+  </string>
+  <string key="SerialKillerKilledCH">
+    <value>شکارچی {0}در حال جق زدن مشغول پیداکردن رئیس فرقه بود زمانی که داشت توی جنگل دنبال رد پای رئیس فرقه میرفت قاتل زنجیره ای بهش حمله میکنه و ،معامِلَشو میبُره و میکشتش!</value>
+  </string>
+  <string key="CultConvertWolfPublic">
+    <value>دیشب {0} رفت که گرگارو دعوت کنه به فرقه! ولی نمیدونست ک گرگا پارش میکنن،گرگا {0} رو پاره پوره کردن و جنازشو ریختن تو غذای رییس فرقه</value>
+  </string>
+  <string key="CultConvertKillerPublic">
+    <value>شب قبل فرقه گرا ها میخواستن یک عضو جدید رو به جقی کنن و به فرقه دعوت کنن، {0} مامور شد که یکی رو به فرقه دعوت کنه، اما دیگه خبری از {0} نشد! صبح روز بعد اعضای فرقه بعد از جق صبحگاهی قلب {0} رو جلوی در خونه رئیس فرقه پیدا میکنن! قاتل زنجیره ای {0} تیکه تیکه کرده!</value>
+  </string>
+  <string key="GAGuardedKiller">
+    <value>شب قبل {0} میخواست یکی رو از شر قاتل زنجیره ای نجات بده غافل از اینکه کسی که ازش محافظت میکنه خود قاتل زنجیره ایه جقیه، {0} درحالی که داشت از خونه محافظت میکرد، قاتل زنجیره ای از پشت بهش تجاوز میکنه و میکشتش!</value>
+  </string>
+  <string key="GAGuardedWolf">
+    <value>شب قبل {0}جق نزده بوده و از یه گرگ محافظت کرده😭. صبح همه اهالی بلند میشن و میبینن فرشته نگهبانشون لخت شده و کنار مجسمه ای که درمرکز روستا قرار داره مرده!</value>
+  </string>
+  <string key="HunterKillsWolfEnd">
+    <value>شکارچی {0} توی روستا با {1} تنها مونده! {1} میره که به شکارچی حمله کنه و اونو بکشه، اما شکارچی هنگام لایو دیدن بلند میشه که بره بزنه و متوجه {1} میشه سریع تفنگشو برمیداره، {1} فرار میکنه اما {0} دوتا تیر شلیک میکنه، تیر اول به کمر {1} اثابت میکنه و تیر دوم به ما تحتش میخوره و اونو از پا در میاره. شکارچی تنها بازمانده ی جقیه روستاست🎉</value>
+  </string>
+  <string key="WolfKillsHunterEnd">
+    <value>شکارچی {0} توی روستا با {1} تنها مونده! {1} میره که به شکارچی حمله کنه و اونو بکشه، اما شکارچی در حال جق زدن بلند میشه و متوجه {1} میشه سریع میره سمت تفنگش اما فرصت نمیکنه که تفنگشو دستش بگیره و {1} میگیره و پارش میکنه! {1} تنها گرگ بازمانده روستاست و تنهایی تا اخرش جق میزنه🐺💦</value>
+  </string>
+  <string key="CHKillsCultistEnd">
+    <value>تنها فرقه گرای بازمانده روستا {0} بود که زمانی که صبح بعد از جق زدن داشت سمت میدون شهر میرفت، با شکارچی {1} روبه رو میشه! شکارچی، همون موقع تفنگشو در میاره که به {0} شلیک کنه ولی {0} همون موقع گلنارشو در میاره و میگه اینو بگیر و منو نکش ولی شکارچی همونجا گلنارو تو حلقش فرو میکنه و اون میمیره ،شکارچی برنده اس</value>
+  </string>
+  <string key="SecondsAdded">
+    <value>مدت زمان جوین در بازی تغییر یافت به {0} ثانیه! \n خب {1} ثانیه باقی مونده سریع join بدین!</value>
+  </string>
+  <string key="SecondsRemoved">
+    <value>زمان ورود به بازی به {0} ثانیه کاهش یافت!  {1} ثانیه برای join شدن فرصت دارید</value>
+  </string>
+  <string key="CantExtend">
+    <value> پشمک فقط ادمینا میتونن زمان جوین زرو تغییر بدن بیا برو رد کارت</value>
+  </string>
+  <string key="AllowExtendQ">
+    <value>آیا بازیکنان می‌توانند زمان پیوستن را تمدید کنند؟
+وضعیت فعلی: تمدید {0}
+نکته: ادمین‌ها همیشه می‌توانند زمان را تمدید کنند</value>
+  </string>
+  <string key="AllowExtendA">
+    <value>بله {0} بازیکنان برای تمدید زمان عضویت</value>
+  </string>
+  <string key="MaxExtendQ">
+    <value>حداکثر تعداد ثانیه‌ای که یک دستور /extend می‌تواند به زمان پیوستن اضافه کند را انتخاب کنید.
+تنظیم پیش‌فرض: {0}
+وضعیت فعلی: {1}</value>
+  </string>
+  <string key="MaxExtendA">
+    <value>حداکثر زمان به روی {0} ست شد.</value>
+  </string>
+  <string key="WolvesEatDrunkBlockSecondKill">
+    <value>اوه اوه! {0} مست بوده! و حالا شما نمیتونید حمله کنید {1}...</value>
+  </string>
+  <string key="JoinButton">
+    <value>وارد شو کسکش !</value>
+  </string>
+  <string key="NotMember">
+    <value>تو کسکش ممبر عادی نیستی وارد نمیتونی بشی {0}.</value>
+  </string>
+  <string key="JoinByButton">
+    <value>برای وارد شدن دستور join رو بزن کسکش .</value>
+  </string>
+  <string key="PlayerVoteCounts">
+    <value>تعداد کسکش هایی که رای دادن {0} از {1} میباشد </value>
+  </string>
+  <string key="EnableSecretLynchQ">
+    <value>آیا رای‌گیری مخفیانه فعال باشد؟
+وضعیت فعلی: {0}</value>
+  </string>
+  <string key="EnableSecretLynchA">
+    <value>رای‌گیری مخفیانه روی این حالت تنظیم شد: {0}</value>
+  </string>
+  <string key="NoAutoJoin">
+    <value>کسکش اعظم {0} توجه داشته باش ک تو توسط زدن جوین زیر بنر بازی وارد بازی شدی</value>
+  </string>
+  <string key="GroupNotFound">
+    <value>احمق جقی این دستور یافت نمیشه کیرم دهنت . برو توی گروه دستور بزن کسکش</value>
+  </string>
+  <string key="DeletedFromWaitList">
+    <value>دوست عزیز {0} از لیست انتظار حذف شدی هاها قدرت ادمین های جقیو دست کم نگیر</value>
+  </string>
+  <string key="HaveJoined">
+    <value>{0} این کسکش ها در 30 ثانیه اخیر جوین بازی شدن</value>
+  </string>
+  <string key="AllowCult">
+    <value>فرقه</value>
+  </string>
+  <string key="AllowTanner">
+    <value>منافق</value>
+  </string>
+  <string key="AllowFool">
+    <value>احمق</value>
+  </string>
+  <string key="EnableSecretLynch">
+    <value>رای مخفیانه</value>
+  </string>
+  <string key="RandomMode">
+    <value>رندوم مود</value>
+  </string>
+  <string key="AllowExtend">
+    <value>تغییر زمان جوین</value>
+  </string>
+  <string key="ShowRolesDeath">
+    <value>افشای نقش </value>
+  </string>
+  <string key="AllowFlee">
+    <value>فرار کردن</value>
+  </string>
+  <string key="ShowIDs">
+    <value>نمایش آی دی </value>
+  </string>
+  <string key="ShowIDsQ">
+    <value>دوست دارید آی دی ها در هنگام جوین شدن نمایش داده شوند؟\nCurrent: {0}</value>
+  </string>
+  <string key="ShowIDsA">
+    <value>{0} شناسه‌ها</value>
+  </string>
+  <string key="All">
+    <value>همه</value>
+  </string>
+  <string key="RandomModeQ">
+    <value>دوست دارید بازی های رندوم انجام بدید ؟ برای مثال رای دادن مخفی وجود منافق و... در بازی به صورت رندوم خواهد بود\nCurrent:{0}</value>
+  </string>
+  <string key="RandomModeA">
+    <value>وضعیت رندوم مود تنظیم شد : {0}</value>
+  </string>
+  <string key="AllowNSFW">
+    <value>بسته‌های گیف بزرگسالان</value>
+  </string>
+  <string key="AllowNSFWQ">
+    <value>آیا بازیکنان بتوانند بسته‌های گیف بزرگسالان داشته باشند؟
+وضعیت فعلی: {0}</value>
+  </string>
+  <string key="AllowNSFWA">
+    <value>{0} گیف‌های بزرگسالان</value>
+  </string>
+  <string key="TannerEnd">
+    <value> {0} به اطراف با بهت نگاه میکنه، دیگه کسی نیست که بتونه با یادش جق بزنه ، دیگه کسی نمونده که بتونه بهش بگه یک پرنده داره که سیگار میکشه، {0} مات و مبهوت به جنازه های باقی روستایی ها خیره میشه و بعد خودش رو با چوبه ی اعدام دار میزنه...این است سرنوشت غم انگیز یک منافق جقی!</value>
+  </string>
+  <string key="SorcererEnd">
+    <value> {0} از خواب بلند میشه و احساس میکنه که کمرش از جق زیاد درد گرفته ، دنبال یک تخمی توی روستا میگرده اما احساس میکنه که همه ی دوستاش رو از دست داده حالا وقتشه که بره دنبال یک زندگی جدید ... بله  {0} تصمیم میگیره که باقی عمرشو به عنوان یک پورن استار توی یک کشور ناشناس زندگی کنه</value>
+  </string>
+  <string key="WhatVariantVets">
+    <value>چی زبانی؟\nCurrent: {0}\nاز اونجایی که 500 تا بازی انجام دادی میتونی عضو بشی در: </value>
+  </string>
+  <string key="Skip">
+    <value>رد کردن</value>
+  </string>
+  <string key="DGTransformToLycan">
+    <value>این{0} مرد و تو به گرگ ایکس تبدیل شدی هم تیمی هات عبارتنند از: {1}</value>
+  </string>
+  <string key="NegSeerSees">
+    <value>تو دیدی که {0} ،{1} نیست.</value>
+  </string>
+  <string key="AskSandman">
+    <value>میخوای امشب همه رو به خواب ببری؟</value>
+  </string>
+  <string key="SandmanSleepAll">
+    <value>با خوندن این ورد توسط {0} ,مردم به خانه خود می روند و با یک ملودی زیبا به خواب عمیقی فرو می روند و هیچکس قادر به استفاده از توانایی هایش نیست.</value>
+  </string>
+  <string key="SandmanNight">
+    <value>همانطور که همه به خونه هاشون میروند و به سختی خودشون را به تختشون میرسانند به خواب سنگینی میرن. به طوری که فراموش میکنن حتی خوابشون برده</value>
+  </string>
+  <string key="AllowThiefQ">
+    <value>نقش دزد فعال باشه؟
+     حالت فعلی: {0}</value>
+  </string>
+  <string key="AllowThiefA">
+    <value>نقش دزد: {0}</value>
+  </string>
+  <string key="ThiefFullQ">
+    <value>دزد هرشب فعال باشه؟
+    حالت فعلی: {0}</value>
+  </string>
+  <string key="ThiefFullA">
+    <value>دزد هر شب فعال است:{0}</value>
+  </string>
+  <string key="AllowThief">
+    <value>فعال کردن دزد</value>
+  </string>
+  <string key="ThiefFull">
+    <value>حالت کامل دزد</value>
+  </string>
+  <string key="RoleInfoWolfMan">
+    <value>تو گرگ نمایی👱🌚!
+در اصل یه روستایی هستی اما از اونجایی که وقت زیادی رو تو جنگل گذروندی،پیشگو وقتی استعلامت کنه تو رو گرگ میبینه.</value>
+  </string>
+  <string key="WolfMan">
+    <value>گرگ نما 👱🌚</value>
+  </string>
+  <string key="AboutWolfMan">
+    <value>تو گرگ نمایی👱🌚!
+در اصل یه روستایی هستی اما از اونجایی که وقت زیادی رو تو جنگل گذروندی،پیشگو وقتی استعلامت کنه تو رو گرگ میبینه.</value>
+  </string>
+  <string key="RoleInfoLycan">
+    <value>تو گرگ ایکس هستی🐺🌝
+با تیم گرگایی اما پیشگو تو رو یه روستایی ساده میبینه.</value>
+  </string>
+  <string key="Lycan">
+    <value>گرگ ایکس 🐺🌝</value>
+  </string>
+  <string key="AboutLycan">
+    <value>تو گرگ ایکس هستی🐺🌝
+با تیم گرگایی اما پیشگو تو رو یه روستایی ساده میبینه.</value>
+  </string>
+  <string key="RoleInfoOracle">
+    <value>تو پیشگوی نگاتیوی هستی 🌀. هرشب میتونی نقش یه نفرو ازم بپرسی ولی فقط نقشی ک نداره رو بهت میگم. به تو فقط نقش هایی گفته میشه که هنوز زنده ان. پس حواست باشه چه نقشایی رو بهت میگم چون اونا هنوز زنده ان.</value>
+  </string>
+  <string key="Oracle">
+    <value>پیشگوی نگاتیوی 🌀</value>
+  </string>
+  <string key="AboutOracle">
+    <value>تو پیشگوی نگاتیوی. هرشب میتونی نقش یه نفرو ازم بپرسی ولی فقط نقشی ک نداره رو بهت میگم. به تو فقط نقش هایی گفته میشه که هنوز زنده ان. پس حواست باشه چه نقش هایی رو بهت میگم چون از بین نقش هایی که هنوز زنده ان انتخاب میکنم.</value>
+  </string>
+  <string key="RoleInfoSandman">
+    <value>تو خواب گذار هستی💤. یک بار در هر بازی میتونی از جادوت استفاده کنی و یه شب همرو به خواب ببری. اون شب هیچکس نمیتونه از نقشش استفاده کنه</value>
+  </string>
+  <string key="Sandman">
+    <value>خواب گذار 💤</value>
+  </string>
+  <string key="AboutSandman">
+    <value> تو خواب گذار هستی💤. یک بار در هر بازی میتونی از جادوت استفاده کنی و یه شب همرو به خواب ببری. اون شب هیچکس نمیتونه از نقشش استفاده کنه</value>
+  </string>
+  <string key="RoleInfoPacifist">
+    <value>
+تو  صلح گرا هستی☮️.هر زمان اراده کنی میتونی با قدرت بیان و حرف های احساسی مردم رو متقاعد کنی که رای ندن در نتیجه کسی اعدام نمیشه😊</value>
+  </string>
+  <string key="Pacifist">
+    <value>صلح گرا☮️</value>
+  </string>
+  <string key="AboutPacifist">
+    <value>
+تو  صلح گرا هستی☮️.هر زمان اراده کنی میتونی با قدرت بیان و حرف های احساسی مردم رو متقاعد کنی که رای ندن در نتیجه کسی اعدام نمیشه😊</value>
+  </string>
+  <string key="RoleInfoWiseElder">
+    <value>تو ریش سفیدی📚اگه گرگا بخورنت بار اول زنده میمونی،ولی دفعه دوم خورده میشی.اگه یه روستایی با قابلیت خاص تو رو بکشه از شدت عذاب وجدان نقششو از دست میده و به روستایی ساده تبدیل میشه.</value>
+  </string>
+  <string key="WiseElder">
+    <value>ریش سفید 📚</value>
+  </string>
+  <string key="AboutWiseElder">
+    <value>تو ریش سفیدی📚اگه گرگا بخورنت بار اول زنده میمونی،ولی دفعه دوم خورده میشی.اگه یه روستایی با قابلیت خاص تو رو بکشه از شدت عذاب وجدان نقششو از دست میده و به روستایی ساده تبدیل میشه.</value>
+  </string>
+  <string key="RoleInfoThief">
+    <value>تو دزدی😈. شب که میشه میتونی یکیو انتخاب کنی و نقششو بدزدی. کسی که نقششو دزدیدی تبدیل میشه به روستای ساده.</value>
+  </string>
+  <string key="RoleInfoThiefFull">
+    <value>تو دزد😈 هستی.
+     از اونجا که حالت دزد برای هر شب فعال است.شما 50 درصد شانس دارید که نقش بازیکن رو بدزدید.اگه شما نقش اون بازیکن رو با موفقیت بدزدید اون شخص دزد جدید میشود و سرقت نقش ها ادامه پیدا میکند.</value>
+  </string>
+  <string key="Thief">
+    <value>دزد😈</value>
+  </string>
+  <string key="AboutThief">
+    <value>تو دزدی😈. شب که میشه میتونی یکیو انتخاب کنی و نقششو بدزدی. کسی که نقششو دزدیدی تبدیل میشه به دزد و  میتونه شبه بعد نقش یه نفره دیگرو بدزده. اگه در پایان بازی دزد باقی بمونی میبازی.</value>
+  </string>
+  <string key="AskPacifist">
+    <value>این دکمه رو فشار بده ویه سخنرانی در مورد حقوق بشر بکن، یادت باشه وقتی این کار رو بکنی جلوی رای دادن روستا رو میگیری و کسی اعدام نمیشه 😐</value>
+  </string>
+  <string key="PacifistNoLynch">
+    <value>صلح گرای☮️ عزیز،{0}، یه سخنرانی تاثیر گذار در مورد حقوق بشر ،دوستی ها و اعتماد به هم میکنه، روستاییان قانع میشن  که امروز رای ندن و کسی اعدام نشه. 💜😎</value>
+  </string>
+  <string key="PacifistNoLynchNow">
+    <value>به خاطر سخنرانی پر احساس و شور انگیز صلح گرا☮️ ، امروز رای گیری نداریم!</value>
+  </string>
+  <string key="WolvesTriedToEatWiseElder">
+    <value>شما به  {0}  حمله کردین اما متاسفانه {0} ریش سفید 📚 بود و جلوی حمله رو گرفت. اما خوشبختانه هیچ کدومتون رو نشناخت.</value>
+  </string>
+  <string key="WolvesAteWiseElderPM">
+    <value>گرگا بهت حمله کردن 😨 اما نمیدونستن که تو ریش سفید 📚 هستی و این ریشا رو تو آسیاب سفید نکردی که بیان بزنن برن😏تو جلوشون وایسادی اما نتونستی هیچ کدومشون رو بشناسی</value>
+  </string>
+  <string key="HunterKilledWiseElder">
+    <value>کلانتر🎯 {0} به ریش سفید 📚{1} شلیک کرد🙁{0} بعد از این شلیک دچار عذاب وجدان میشه به خاطر این حرکت ناشایست خودش و تفنگشو میزاره کنار برای همیشه... او الان یک روستایی ساده است</value>
+  </string>
+  <string key="GunnerShotWiseElder">
+    <value>تفنگدار🔫 {0} با تیر ریش سفید 📚 ابادی {1} رو میکشه 😳{0} خودش هم باورش نمیشه اونی که کشته ریش سفید روستاس.{0} به پهنای صورت گریه میکنه و تو سر خودش میزنه و تفنگ خودشو میشکنه می اندازه توی چاه و یه بیل بر میداره و یه روستایی ساده میشه🚶🏻</value>
+  </string>
+  <string key="ThiefStealFailed">
+    <value>تو سعی کردی نقش {0} رو بدزدی اما موفق نشدی این کارو انجام بدی ...</value>
+  </string>
+  <string key="ThiefStealDead">
+    <value>تو سعی کردی نقش {0} رو بدزدی اما موفق نشدی این کارو انجام بدی چون {0} مرده😐</value>
+  </string>
+  <string key="ThiefStoleYourRole">
+    <value>😑نقش شما دزدیده شد! شما الان {0} هستید.</value>
+  </string>
+  <string key="ThiefStoleRole">
+    <value>😁تو با موفقیت نقش {0} دزدیدی. </value>
+  </string>
+  <string key="ThiefToMason">
+    <value>حاجی {0} دیگه همتیمی شما نیست {1} الان شده فراماسون درست مثل شما ها</value>
+  </string>
+  <string key="ThiefTransformToMason">
+    <value>هم تیمی های شما(درصورت وجود) عبارت اند از:{0}.</value>
+  </string>
+  <string key="ThiefToCult">
+    <value>حاجی {0} دیگه همتیمی شما نیست به جاش {1} فرقه شده دقیقا مثل شماها.</value>
+  </string>
+  <string key="ThiefToWolf">
+    <value>حاجی {0} دیگه همتیمی شما نیست به جاش {1} گرگ شده دقیقا مثل شماها.</value>
+  </string>
+  <string key="ThiefTransformNewTeammates">
+    <value>هم تیمی های شما(درصورت وجود) عبارت اند از:{0}.</value>
+  </string>
+  <string key="ThiefEnd">
+    <value>🚶🏻{0} در اطراف روستا میچرخه اما دیگه هیچ نقش جالبی نیست که بدزده  همه به فنا رفتن {0} سریعا روستا رو ترک میکنه و میره تو یه روستای دیگه دوباره نقشا رو بدزده...</value>
+  </string>
+  <string key="ThiefStealChosen">
+    <value>تو {0} رو انتخاب کردی که نقششو بدزدی.😈</value>
+  </string>
+  <string key="AskThief">
+    <value>نقش کیو میخوای بدزدی؟😈</value>
+  </string>
+  <string key="SecretLynchResultEach">
+    <value>این {0} نفر رای دادن به {1}:{2}</value>
+  </string>
+  <string key="SecretLynchResultFull">
+    <value>نتیجه رای های امروز عبارت اند از :
+      {0}</value>
+  </string>
+  <string key="SecretLynchResultNumber">
+    <value>این {0} نفر رای دادن به {1}.</value>
+  </string>
+  <string key="SecretLynchShowVotes">
+    <value>حالت رای مخفی:تعداد  رای ها</value>
+  </string>
+  <string key="SecretLynchShowVotesQ">
+    <value>وقتی حالت رای مخفی روشن است.تعداد رای ها در اخر رای گیری نشان داده بشه؟
+      حالت فعلی :{0}</value>
+  </string>
+  <string key="SecretLynchShowVotesA">
+    <value>وقتی حالت رای مخفی روشن است.تعداد رای ها در اخر رای گیری نشان داده خواهد شد:{0}</value>
+  </string>
+  <string key="SecretLynchShowVoters">
+    <value>حالت رای مخفی: رای دهندگان</value>
+  </string>
+  <string key="SecretLynchShowVotersQ">
+    <value>وقتی حالت رای مخفی روشن است. و تعداد رای ها در اخر رای گیری نشان داده خواهد شد.نام رای دهنده به هر بازیکن نیز نشان داده شود؟
+      حالت فعلی:{0}</value>
+  </string>
+  <string key="SecretLynchShowVotersA">
+    <value>وقتی حالت رای مخفی روشن است. و تعداد رای ها در اخر رای گیری نشان داده خواهد شد.نام رای دهنده به هر بازیکن نیز نشان داده خواهد شد:{0}</value>
+  </string>
+  <string key="CultistBitten">
+    <value>عجیبه .... امشب جمع شدین که یکی رو فرقه کنید اما متوجه شدین که {0} اینجا نیست!یعنی چه اتفاقی براش افتاده؟🤔</value>
+  </string>
+  <string key="Peace">
+    <value>صلح!</value>
+  </string>
+  <string key="LynchPeaceTimeout">
+    <value>به خاطر سخنرانی پر احساس و شور انگیز صلح گرا☮️ ، امروز رای گیری نداریم!</value>
+  </string>
+  <string key="ThiefStoleYourRoleThief">
+    <value>😑متاسفانه نقش شما دزدیده شده.شما الان دزد😈 جدید هستی و میتونی شب بعد نقش یکی رو بدزدی😁</value>
+  </string>
+  <string key="ThiefStoleYourRoleVillager">
+    <value>😑متاسفانه نقش شما دزدیده شده.شما الان یه روستایی ساده👱 هستی. بیلت رو بردار برو تو مزرعه صفا کن</value>
+  </string>
+  <string key="SerialKillerKilledYou" isgif="true">
+    <value>تق تق!😱پشت در کسی نیست جز قاتل سریالی که شما رو میکشه.</value>
+    <value>قاتل سریالی دستاتو میبنده و خنجر تیزشو تو قلبت فرو میکنه 🔪</value>
+  </string>
+  <string key="ThiefTeamEnd">
+    <value>گروه دزد</value>
+  </string>
+  <string key="StealKiller">
+    <value>اوه.. میخواستی نقش یکی رو بدزدی اما طرف قاتل بود😐زد جلوی خونه اش پرپرت کرد . اخه کسی از قاتل هم نقش میدزده؟؟؟</value>
+  </string>
+  <string key="ThiefStoleKiller">
+    <value>دزد محترم {0}، رفت در خونه یکی که نقششو بدزده اما ای دل غافل که به کاهدون زده  طرف قاتل زنجیری بود زد پانکراسشو از گلوش کشید بیرون😶</value>
+  </string>
+  <string key="BeholderSeerStolen">
+    <value>آقای دزد نقش پیشگو رو دزدیده😶! {0} الان پیشگوی جدیده و {1} دیگه نمیتونه پیشگویی کنه.</value>
+  </string>
+  <string key="Troublemaker">
+    <value> دردسرساز 🤯</value>
+  </string>
+  <string key="AboutTroublemaker">
+    <value> دردسرساز یک نوجوان خشمیگین توی شهر است که وقتی شروع کند به فریاد زدن روستا از کنترل خارج میشود و روستایی ها برای ساکت کردن او در روز دوبار رای گیری میکنند. </value>
+  </string>
+  <string key="RoleInfoTroublemaker">
+    <value> تو دردسرسازی 🤯. بعنوان یک نوجوان در روستا که درحال رسیدن به سن بلوغ است. یک روز، وقتی که حس میکنید از همه چیز ناراحتید میتوانید باعث یک خشم عمومی شوید تا روستایی ها در آن روز دوبار رای گیری کنند! </value>
+  </string>
+  <string key="AskTroublemaker">
+    <value> میخوای امروز دردسری ایجاد کنی؟ </value>
+  </string>
+  <string key="TroublemakerDoubleLynch">
+    <value> دردسرساز {0} 🤯 باعث خشم روستاییا شده و همه به اطراف حرکت میکنند و برای رسیدن به رضایت فریاد میزنند. پس شما امروز دو بار رای گیری میکنید! </value>
+  </string>
+  <string key="TroubleDoubleLynchNow">
+    <value> بخاطر مشکلات ایجاد شده شما امروز دوبار رای گیری میکنید. به امید اینکه فردا مشکلی پیش نیاید </value>
+  </string>
+  <string key="Chemist">
+    <value> شیمیدان 👨‍🔬 </value>
+  </string>
+  <string key="AboutChemist">
+    <value>  شیمیدان یه فرد دیوانس که دوتا معجون درست میکنه و یکی از اون معجون ها بسیار کشندس! اونا رو جلوی بقیه قرار میده و مجبورشون میکنه تا یکی از معجون ها رو بردارن و خودش معجون دیگر را مینوشد. هنگامی که به دیدن شما آمد موفق باشید! </value>
+  </string>
+  <string key="RoleInfoChemist">
+    <value> تو یه شیمیدان هستی 👨‍🔬. هرشب دوتا نوشیدنی درست میکنی که یکی از اونها سمی و دیگری خنثی است، اما آنها کاملا شبیه یکدیگر هستند. هرشب تو میتونی یه نفر رو انتخاب کنی و مجبورش کنی تا باهات نوشیدنی بخوره. ممکنه خوش شانس نباشی و نوشیدنی سمی رو بخوری و بمیری! موفق باشی! </value>
+  </string>
+  <string key="ChemistBrewing">
+    <value> در حالی که روستاییا دارن میرن سمت رختخواب، شما هنوز توی آزمایشگاه هستید و دارید معجونی برای فرداشب درست میکنید. مواظب باشید گرفتار گرگ ها نشوید. </value>
+  </string>
+  <string key="AskChemist">
+    <value> امشب کی میتونه یه میزبان و شریک خوب توی شرط بندی باشه؟ </value>
+  </string>
+  <string key="ChemistTargetDead">
+    <value> تو به خونه {0} رفتی تا باهم نوشیدنی بخورید، اما اون مرده بود! </value>
+  </string>
+  <string key="ChemistVisitYouSK">
+    <value>  شیمیدان 👨‍🔬 {0} اومد پیش تو که و چاقوش رو درآورد تا تو رو مجبور به نوشیدن کنه اما تو هم چاقوت رو درآوردی. بنظر میرسه چاقوی تو قوی تر بوده 🤷‍♂️ </value>
+  </string>
+  <string key="ChemistSK">
+    <value> تو رفتی که {0} مجبور به انتخاب یک معجون کنی اما اون قاتل بود و تو رو کشت 🔪</value>
+  </string>
+  <string key="ChemistSKPublic">
+    <value> شیمیدان 👨‍🔬 {0} قاتل سریالی را به انجام بازی مرگ اجبار کرد. به نظر میرسه قاتل حوصله انجام بازی را نداشت... بدن {0} کنار کیسه ای که داخلش دو تا معجون بود پیدا شد. </value>
+  </string>
+  <string key="ChemistVisitYouSuccess">
+    <value> شیمیدان به دیدن شما آمد تا باهم نوشیدنی بخورید 👨‍🔬 اون شما رو مجبور کرد تا انتخابی داشته باشید اما متاسفانه سم رو انتخاب کردید. چه روش غم انگیزی برای ترک این دنیا بود! </value>
+  </string>
+  <string key="ChemistSuccess">
+    <value> شما به دیدن {0} رفتید و به او حق انتخاب دادید. خوشبختانه اون سم رو انتخاب کرد. شما به خانه برگشتید و از مهارت شرط بندی خود راضی هستید. </value>
+  </string>
+  <string key="ChemistSuccessPublic">
+    <value> شیمیدان 👨‍🔬 به دیدن {0} رفت تا باهم نوشیدنی بخورند اما {0} انتخاب خوبی نداشت و سم رو انتخاب کرد، {1} </value>
+  </string>
+  <string key="ChemistVisitYouFail">
+    <value> شیمیدان 👨‍🔬 {0} به دیدن شما آمد. اون شما رو مجبور کرد تا یک معجون را انتخاب کنید. بعد از لحظه ای تردید، شما انتخاب خوبی داشتید! خوش به حالتون! </value>
+  </string>
+  <string key="ChemistFail">
+    <value> شما به دیدن {0} رفتید و به آن اجازه دادید یک معجون انتخاب کند. اما اون انتخاب خوبی داشت و شما شربت سمی را نوشیدید و مردید! شاید باید کار بهتری انجام میدادید.! </value>
+  </string>
+  <string key="ChemistFailPublic">
+    <value> شیمیدان {0} 👨‍🔬 مرده پیدا شد. ظاهرا {0} دیشب بدشانس بوده و شربت سمی را نوشیده. خوشحال باشید که هیچوقت از اون دارو نخریدید. </value>
+  </string>
+  <string key="ChemistTargetEmpty">
+    <value> رفتی که با {0} نوشیدنی بخوری اما خونه نبود! </value>
+  </string>
+  <string key="CultistsList">
+    <value> اعضای فرقه درحال حاضر: {0}</value>
+  </string>
+  <string key="SnowWolf">
+    <value> گرگ برفی 🐺☃️ </value>
+  </string>
+  <string key="RoleInfoSnowWolf">
+    <value> تو گرگ برفی هستی 🐺☃️! هرشب سراغ یه نفر میری منجمدش میکنی. کسی که یخ زده نمیتونه اون شب کاری انجام بده. ولی یادت باشه نمیتونی یه نفر رو دوبار پشت هم منجمد کنی. </value>
+  </string>
+  <string key="AboutSnowWolf">
+    <value> گرگ برفی 🐺☃️ در کوهستان برفی نزدیک روستا زندگی میکنه و در کار با یخ و برف استاد شده . اون ترجیح میده که تنها باشه. اون میتونه یه نفر رو انتخاب کنه و باعث یخ زدنش بشه. کسی که یخ زده نمیتواند فعالیتی داشته باشد اما باعث میشود که در شب بعدی از منجمد شدن در امان باشد. </value>
+  </string>
+  <string key="AskFreeze">
+    <value> میخوای امشب کی رو منجمد کنی؟ </value>
+  </string>
+  <string key="WolfPackList">
+    <value> گرگ ها عبارتند از: {0}</value>
+  </string>
+  <string key="WolfPackSnowList">
+    <value> گرگ ها عبارتند از: {0} و گرگ برفی {1} </value>
+  </string>
+  <string key="DGTransformToAlphaWithSnow">
+    <value> حالا {0} مرده و تو تبدیل به گرگ آلفا شدی! گرگ ها عبارتند از: {1} و گرگ برفی {2} </value>
+  </string>
+  <string key="DGTransformToWolfCubWithSnow">
+    <value> حالا {0} مرده و تو تبدیل به توله گرگ شدی! گرگ ها عبارتند از: {1} و گرگ برفی {2}</value>
+  </string>
+  <string key="DGTransformToWolfWithSnow">
+    <value> حالا {0} مرده و تو تبدیل به گرگ شدی! گرگ ها عبارتند از: {1} و گرگ برفی {2}</value>
+  </string>
+  <string key="DGTransformToLycanWithSnow">
+    <value> حالا {0} مرده و تو تبدیل به گرگ ایکس شدی! گرگ ها عبارتند از: {1} و گرگ برفی {2}</value>
+  </string>
+  <string key="DGTransformToSnowWolf">
+    <value> حالا {0} مرده و تو تبدیل به گرگ برفی شدی {1}</value>
+  </string>
+  <string key="DGToSnowWolf">
+    <value> همزاد یعنی {0} الان تبدیل به گرگ برفی شده! </value>
+  </string>
+  <string key="WildChildSnowTransform">
+    <value> چون الگوی تو یعنی {0} مرده تو تبدیل به گرگ شدی! گرگ ها عبارتند از: {1} و گرگ برفی {2}</value>
+  </string>
+  <string key="ThiefToSnowWolf">
+    <value> نقش {0} رو دزدیدن و حالا {1} بجای اون تبدیل به گرگ برفی شده! </value>
+  </string>
+  <string key="HarlotFrozen">
+    <value> هنگامی که درب خانه را باز میکنی باد بسیار سردی وزیده و یخ میزنی 🐺☃️! تو در سکوت خیابان، منتظر طلوع آفتاب میمانی. </value>
+  </string>
+  <string key="ChemistFrozen">
+    <value> هنگامی که وسایل خود را برای خوردن نوشیدنی جمع میکردید باد سردی از پنجره ها وزید و شما یخ زدید 🐺☃️! از گوشه ی چشم معجون هایت را دیدی که منجمد شده اند. بنظر میرسد که آنها هم راه فراری نداشتند. بزودی خورشید طلوع میکند و دیگر مشکلی نخواهید داشت. </value>
+  </string>
+  <string key="CultistFrozen">
+    <value> وقتی که داشتی برای دعوت کردن آماده میشدی باد سردی وزید و تو یخ زدی 🐺☃️! هم تیمی های تو بهت قول دادند که امشب کارشون رو خوب انجام بدن. </value>
+  </string>
+  <string key="CHFrozen">
+    <value> هنگامی که شمشیر خود را برای شکار برمیداشتی باد سردی وزید و تو را منجمد کرد 🐺☃️! اعضای بدن تو تا زمانی که در این حالت هستی درد میکشند </value>
+  </string>
+  <string key="SeeingFrozen">
+    <value> همانطور که پشت میز خود آماده استفاده از قدرت ذهنی میشدید باد سردی از پنجره وارد شد و شما را منجمد کرد 🐺☃️! اما نگران نباشد، زیرا با طلوع خورشید یخ شما آب میشود. </value>
+  </string>
+  <string key="GAFrozen">
+    <value> هنگامی که بالهایت را برای محافظت آماده میکردی باد سردی وزید و تو رو منجمد کرد 🐺☃️ شما به یکباره خود را همانند تزئینات درخت کریسمس تصور کردید </value>
+  </string>
+  <string key="SKFrozen">
+    <value> درحالی که داشتی کلکسیون کبدهات رو برای بار آخر تحسین میکردی و از درب خانه خارج میشدی باد سردی از پنجره وزید و تو یخ زدی 🐺☃️! وقتی که صبح شد با خود قسم میخورید هنگام بیرون آوردن کبد گرگ برف بیشترین رنج رو بهش تحمیل کنید. </value>
+  </string>
+  <string key="ThiefFrozen">
+    <value> هنگامی که در اطراف روستا افتاده بودی باد سردی وزید و تو یخ زدی 🐺☃️! خوشبختانه هوا به قدری تاریک بود که کسی متوجه حضور تو درآنجا نشد، حالا بهتره به خانه برگردی. </value>
+  </string>
+  <string key="DefaultFrozen">
+    <value> دیشب درخواب ناگهان احساس سرما کردی. بیدار شدی تا ببینی سرما از کجاست اما فهمیدی نمیتونی حرکت کنی. بنظر میرسه گرگ برفی تو رو منجمد کرده🐺☃️! دوباره به خواب میروید و مشکلی برای شما ایجاد نمیشود. فقط کمی احساس سرما میکنید. </value>
+  </string>
+  <string key="GuardBlockedSnowWolf">
+    <value> رفتی که {0} رو منجمد کنی، اما فرشته نگهبان با هیکل درشت و تا دندان مسلح خودش جلوی تو رو گرفت</value>
+  </string>
+  <string key="SuccessfulFreeze">
+    <value> تو {0} رو منجمد کردی. امشب هیچ کاری از دستش بر نمیاد! </value>
+  </string>
+  <string key="SnowFrozeKiller">
+    <value> گرگ برفی {0} درحال حرکت به سمت خانه ی قاتل بود اما قاتل متوجهش شد و {0} رو کشت!</value>
+  </string>
+  <string key="SnowWolfTurnWolf">
+    <value> حالا دیگه همه گرگا مردن و فقط تو موندی! دیگه لازم نیست کسی رو منجمد کنی، بجاش میتونی روستایی ها رو بخوری </value>
+  </string>
+  <string key="SnowFrozeHunter">
+    <value> گرگ برفی {0} شب گذشته تلاش کرد تا کلانتر رو منجمد کنه، اما کلانتر گیرش آورد و با تفنگ خودش تونست اون رو متوقف کنه</value>
+  </string>
+  <string key="Lang">
+    <value>تغییر زبان بازی </value>
+  </string>
+  <string key="Mode">
+    <value>تغییر مود بازی</value>
+  </string>
+  <string key="MaxPlayer">
+    <value>تنظیم حد اکثر تعداد بازیکنان</value>
+  </string>
+  <string key="EndRoles">
+    <value>نمایش نقش ها در انتهای بازی</value>
+  </string>
+  <string key="MaxExtend">
+    <value>حداکثر زمان اضافه شده به بازی</value>
+  </string>
+  <string key="DayTimer">
+    <value>تنظیم مدت زمان روز</value>
+  </string>
+  <string key="NightTimer">
+    <value>تنظیم مدت زمان شب </value>
+  </string>
+  <string key="LynchTimer">
+    <value>تنظیم مدت زمان رای گیری</value>
+  </string>
+  <string key="RoleConfig">
+    <value>تنظیمات نقشها</value>
+  </string>
+  <string key="Mechanics">
+    <value>مکانیک بازی</value>
+  </string>
+  <string key="GroupSettings">
+    <value>تنظیمات گروه</value>
+  </string>
+  <string key="Timers">
+    <value>زمان های بازی</value>
+  </string>
+  <string key="Done">
+    <value>اتمام!</value>
+  </string>
+  <string key="Back">
+    <value>بازگشت</value>
+  </string>
+  <string key="ShufflePlayerList">
+    <value>لیست نامنظم بازیکنان</value>
+  </string>
+  <string key="ShufflePlayerListQ">
+    <value>در همه مواقع لیست بازیکنان تغییر کند؟ حالت فعلی  {0}</value>
+  </string>
+  <string key="ShufflePlayerListA">
+    <value>لیست بازیکنان باید همیشه تغییر کند {0}</value>
+  </string>
+  <string key="AboutGraveDigger">
+    <value> تو گورکن هستی ☠️. هرشب برای آخرین افرادی که مردن قبر میکنی (بله حتی گرگینه ها هم سزاوار یک تدفین مناسب هستند). از اونجایی که شما تمام شب رو بیرون از خونه هستید گرگ و فرقه نمیتونن پیداتون کنن مگر اینکه هیچ کاری برای انجام نداشته باشید (بطور مثال کسی نمرده باشه)، چون دراینصورت شما خونه میمونید. هرکسی که به دیدن شما میاد ممکنه توی قبر جدید شما بیوفته، که این بستگی داره شما چند قبر حفر کرده باشید. البته احتمال این اتفاق برای کسایی که نیت خوبی دارن نصف میشه.از اونجایی که شب ها رو بیرون سپری میکنید ممکنه قاتل یا گرگ شما رو ببینن و بکشنتون و هرچه قبرهای بیشتری حفر کنید این احتمال بیشتر میشه. همچنین قاتل سریالی میتونه متوجه بشه که شما خونه هستید یا نه، البته ممکنه در همین حین پاهاش بلرزه و بیوفته توی یک قبر و آسیب ببینه که باعث میشه کنترلش رو برای شکار بعدیش از دست بده </value>
+  </string>
+  <string key="RoleInfoGraveDigger">
+    <value> تو گورکن هستی ☠️مسئولیت شما راحت شدن از شر اجساد روستایی های مردس. شما برای روستایی هایی که آخرین بار مردند قبر حفر میکنید. اگرچه شما معمولا برای تموم کردن اینکار خیلی خسته میشید که این هنوز معلوم نشده. بعضی از بازدیدکننده های شما ممکنه توی قبر بیوفتند... ولی حداقل چون تمام شب رو بیرون هستید گرگ نمیتونه شما رو بخوره. </value>
+  </string>
+  <string key="GraveDigger">
+    <value> گورکن ☠️</value>
+  </string>
+  <string key="DigNoGraves">
+    <value>مرده ها دفن شدن و همه چیز همونطوره که باید باشه. پس میتونی با خیال راحت بخوابی.</value>
+  </string>
+  <string key="DigGraves">
+    <value>شما تا دیروقت برای {0} قبر حفر میکنید. ممکنه روحشون به استراحت بره و بدنشون به آرامش برسه</value>
+  </string>
+  <string key="GraveDiggerFrozen">
+    <value> همانطور که خانه را برای دفن افرادی که مردند ترک میکنید، باد سردی از میان تاریکی ها میوزد و شما را منجمد میکند. فعلا نمیتونید از جاتون تکون بخورید و باید صبر کنید تا خورشید بالا بیاد و یخ ها رو آب کنه. مرده ها باید برای یک شب دیگه هم برای آرامش صبر کنند. </value>
+  </string>
+  <string key="GraveDiggerNotHome">
+    <value> هنگامی که به خانه {0} میروید او را آنجا نمیبینید، تمام چیزی که میبینید یک شمع درخشان تنها بر روی یک قبر است... </value>
+  </string>
+  <string key="WolfFellWolves">
+    <value>شما به خانه {0} رفتید اما {1} در راه توی یک قبر باز افتاد و با نیزه های نقره ای محصور شد!</value>
+  </string>
+  <string key="WolfFell">
+    <value> همانطور که برای بستن قبرهایی که کنده بودید میرفتید متوجه بوی بدی شدید که با بوی بقیه مرده ها فرق داشت. مثه اینکه {0} توی قبر افتاده و مرده! </value>
+  </string>
+  <string key="KillerStumbled">
+    <value> شما کبد {0} را بیرون آوردید اما حین برگشت در یک قبر باز افتادید و پای شما بشدت آسیب دیده. شاید نباید به دنبال اون کبد میرفتید! </value>
+  </string>
+  <string key="KillerRandomKill">
+    <value> هنگامی که در راه خانه {0} بودید درد شدید در پای خود احساس کردید، پس شما تصمیم میگیرید به نزدیک ترین خانه یعنی خانه {1} بروید، حالا شما اون رو کشتید و با عجله به خانه برمیگردید </value>
+  </string>
+  <string key="GuardBlockedRandomKiller">
+    <value>شما به خانه {0} رفتید اما فرشته نگهبان اونجا بود و شما باهاش مبارزه کردید، اما هیچ شانسی وجود نداشت. امشب واقعا شب بدی برای شما بود. </value>
+  </string>
+  <string key="HunterFell">
+    <value> یه شب دیگه بدون اینکه بتونید فرقه ای شکار کنید به خانه برمیگردید، ناامید در قبرستان قدم میزنید و ناگهان به داخل یک قبر میوفتید. شما فریاد میزنید و {0} به سراغ شما میاد اما خیلی دیر شده! </value>
+  </string>
+  <string key="HunterFellDigger">
+    <value> بعد از یک شب خسته کننده شما به خانه برمیگردید قبل از اینکه وارد خانه شوید شمشیری کنار یک قبر میبینید مثل اینکه شکارچی یعنی {0} توی قبر افتاده</value>
+  </string>
+  <string key="CultFell">
+    <value> بعد از یک شب خسته کننده در راه خانه صدای فریادی از یک قبر ناتمام خود میشنوید، با عجله به آنجا میروید و {0} را میبینید که در قبر افتاده. آخه کدوم فرقه گرایی میخواد یه گورکن رو تبدیل کنه؟</value>
+  </string>
+  <string key="CultConvertGraveDigger">
+    <value> در راه خانه {1} ناگهان {0} تصمیم میگیرد به سراغ یک کلیسا برود. اما در قبرستان داخل یک قبر افتاد. شما صدای فریاد او را قبل از افتادن میشنوید اما برای نجات خود فرار میکند! </value>
+  </string>
+  <string key="ChemistFell">
+    <value> همانطور که در راه خانه {0} بودید، فکر میکردید کدام معجون سمی است که ناکهان درون یک قبر افتادید و نیزه ای نقره ای قلب شما را پاره کرد. قبل از اینکه فریادی بزنید مردید.</value>
+  </string>
+  <string key="ChemistFellDigger">
+    <value> مثله اینکه شیمیدان {0} توی قبر افتاده و به طرز بدی کشته شده. </value>
+  </string>
+  <string key="HarlotFell">
+    <value>	شما به خانه {0} رفتید تا اوقات خوشی را سپری کنید، اما در راه به داخل قبری باز سقوط میکنید </value>
+  </string>
+  <string key="HarlotFellDigger">
+    <value> متاسفانه سرنوشت نمیذاره که کمی لذت ببرید، بدن مرده فاحشه {0} رو در یک قبر ناتموم پیدا میکنید.</value>
+  </string>
+  <string key="HarlotVisitDigger">
+    <value> شما به خانه {0} رفتید، خوشبختانه از قبر های ناتموم با دقت گذر کردید. اما وقتی وارد شدید خونه خالی بود! ظاهرا {0} تمام شب رو مشغول بوده </value>
+  </string>
+  <string key="GAFell">
+    <value> متاسفانه امشب بخت با شما یار نبود...شما به سراغ {0} رفتید اما در راه درون یک قبر ناتموم افتادید و مردید! </value>
+  </string>
+  <string key="GAFellDigger">
+    <value> در راه خانه متوجه پر و بال اطراف قبری میشوید، زیاد سخت نیست تا متوجه فرشته نگهبان {0} درون قبر شوید.</value>
+  </string>
+  <string key="ThiefFell">
+    <value> شما آرام در قبرستان حرکت میکنید تا نقش {0} را بدزدید، اما زیاد بر روی حرکت بی صدای خود تمرکز کردید و باعث شد به درون یک قبر بیوفتید </value>
+  </string>
+  <string key="ThiefFellDigger">
+    <value> شب گذشته {0} تلاش کرد تا نقش شما رو بدزده، اما درون یکی از قبر ها افتاد </value>
+  </string>
+  <string key="ArsonistFell">
+    <value> بهتره راجب جاهایی که میرید بیشتر فکر کنید...شما درون یه قبر ناتموم افتادید و نیزه ای نقره ای وارد قلب شما شد! </value>
+  </string>
+  <string key="ArsonistFellDigger">
+    <value> از قبری متوجه بوی نفت سفید میشوید. شما عجله میکنید و آتش زن {0} رو میبینید که درون قبر افتاده، خوشبختانه خانه شما آسیبی ندید. </value>
+  </string>
+  <string key="DefaultFellPublic">
+    <value>یکی از قبرهای قبرستان امشب شامل افراد زیادی میشه... ظاهرا {0} سعی کرد به دیدن گورکنبره اما تو یکی از قبرها افتاد و مرد {1}</value>
+  </string>
+  <string key="HarlotFellPublic">
+    <value> فاحشه {0} در راه خانه ی گورکن بود که درون یک قبر افتاد و مرد. شاید بهتر بود یک شغل دیگه انتخاب میکرد. </value>
+  </string>
+  <string key="CultistFellPublic">
+    <value> فرقه گراها میخواستند کلیسا رو آتیش بزنند، اما {0} که گروه رو هدایت میکرد درون یک قبر افتاد. او فریاد میزد اما بقیه فرقه گراها برای نجات جان خود فرار کردند. </value>
+  </string>
+  <string key="ThiefFellPublic">
+    <value> هنگامی که {0} در قبرستان درحال دزدی بود درون یک قبر افتاد و مرد! </value>
+  </string>
+  <string key="WolfFellPublic">
+    <value> گرگ ها آماده ی حمله بودند اما ناگهان {0} درون قبری افتاد {1}</value>
+  </string>
+  <string key="SerialKillerSpottedYou" isgif="true">
+    <value> شما درحال انجام کار خود بودید اما متاسفانه قاتل زنجیره ای شما رو میکشه </value>
+  </string>
+  <string key="SerialKillerSpotted">
+    <value> همانطور که با خنجری خونی از قبرستان میگذشتید متوجه گورکن {0} شدید، به غریزه خود عمل کردید و تصمیم گرفتید امروز دوتا قربانی داشته باشید... </value>
+  </string>
+  <string key="WolvesSpottedYou" isgif="true">
+    <value> شما تلاش میکنید کار خود را انجام دهید اما ناگهان گرگی از پشت شما رو میکشه </value>
+  </string>
+  <string key="WolvesSpotted">
+    <value> درحال گذر از قبرستان بودید که متوجه گورکن {0} شدید، یکی از شما سریع پشتش پرید و با یه گاز اون رو کشت</value>
+  </string>
+  <string key="WolvesSpottedDiggerPublic">
+    <value> بدن گورکن {0} رو درحالی که همچنان بیل توی دستاش بود پیدا کردند! بنظر میرسه دیشب توسط گرگ ها غافلگیر شده. </value>
+  </string>
+  <string key="KillerSpottedDiggerPublic">
+    <value> بدن گورکن {0} رو درحالی که همچنان بیل توی دستاش بود پیدا کردند! بنظر میرسه بخاطر ضربه های چاقوی قاتل مرده باشه. </value>
+  </string>
+  <string key="AllowArsonist">
+    <value> آتش زن </value>
+  </string>
+  <string key="AllowArsonistQ">
+    <value>آتش زن فعال باشد؟ حالت فعلی: {0}</value>
+  </string>
+  <string key="AllowArsonistA">
+    <value> آتش زن اکنون {0} شد. </value>
+  </string>
+  <string key="BurningOverkill">
+    <value>مرگبار</value>
+  </string>
+  <string key="BurningOverkillQ">
+    <value> آتش زن و قاتل در یک بازی فعال باشند؟ ممکنه مرگبار باشه! 😈 حالت فعلی: {0}</value>
+  </string>
+  <string key="BurningOverkillA">
+    <value>آتش زن و قاتل اکنون در یک بازی {0} شدند. </value>
+  </string>
+  <string key="AboutArsonist">
+    <value> شما آتش زن هستید. همانند قاتل سریالی شما یک تیم تک نفره هستید. هرشب ممکنه یک خانه هدف برای ریختن نفت سفید را انتخاب کنید. هنگامی که یک یا چند خانه آغشته به نفت شد میتوانید با یک جرقه همه افرادی که در آن خانه ها هستند(حتی بازدید کننده ها) را بکشید. هنگامی که شما تنها باقی مانده باشید میبرید. </value>
+  </string>
+  <string key="RoleInfoArsonist">
+    <value> تو آتش زن هستی 🔥. هرشب، میتونی یا خونه ای به نفت سفید آغشته کنی یا با یک جرقه تمام خونه های آغشته به نفت رو آتیش بزنی. زمانی برنده میشی که تنها بازمانده باشی. </value>
+  </string>
+  <string key="Arsonist">
+    <value> آتش زن 🔥</value>
+  </string>
+  <string key="AskArsonist">
+    <value> میخوای یه خونه دیگه رو هم آغشته کنی یا میخوای با یه جرقه همشون رو بسوزونی؟</value>
+  </string>
+  <string key="ArsonistVisitKiller">
+    <value> آتش زن {0} تلاش کرد تا خونه ی قاتل سریالی رو آغشته به نفت کنه... اما بعد از اینکار زنده نموند!</value>
+  </string>
+  <string key="Spark">
+    <value> جرقه </value>
+  </string>
+  <string key="Doused">
+    <value> تونستی با موفقیت خونه ی {0} رو به نفت آغشته کنی </value>
+  </string>
+  <string key="GuardSavedYouFromFire">
+    <value> یه آتش سوزی توی خونه ی شما رخ داد! اما خوشبختانه فرشته نگهبان اونجا بود و جلوش رو گرفت.</value>
+  </string>
+  <string key="GuardSavedFromFire">
+    <value> شما اصلا انتظار نداشتید وقتی برای محافظت از {0} رفتید یک آتش سوزی رخ دهد. اما خوشبختانه به خوبی تونستید کنترلش کنید.</value>
+  </string>
+  <string key="CleanDoused">
+    <value> شما مجبور نبودید در خانه ی {0} با کسی مبارزه کنید پس نگاهی به اطراف انداختید و متوجه شدید خانه به نفت سفید آغشته شده. از اونجایی که کار دیگه ای نداشتید نفت رو از خانه ی {0} رو پاک کردید.</value>
+  </string>
+  <string key="Burning">
+    <value> روستایی ها با حس کردن بوی آتش بیدار شدند... مثل اینکه آتش سوزی رخ داده! شما تلاش میکنید آتش را خاموش کنید، اما بسیار دیر برای نجات افرادی که خانه هایشان بطور عجیبی به نفت آغشته شده بود اقدام کردید. امروز شما برای این افراد عزاداری میکنید:\n{0} </value>
+  </string>
+  <string key="ArsonistWins">
+    <value>تنها آتش زن باقی موند که بر روی تپه ای از خاکستر ایستاده. آتش زن برنده شد... </value>
+  </string>
+  <string key="Burn" isgif="true">
+    <value> همیشه باید یک کپسول آتش نشانی همراه داشته باشید! حالا خانه ی شما در آتش سوخته و شما مردید...</value>
+  </string>
+  <string key="Augur">
+    <value> رمال 🦅</value>
+  </string>
+  <string key="AugurSees">
+    <value> همانطور که به آسمان نگاه میکنید متوجه فرم عجیب پرنده ها میشوید. این فقط میتونه به این معنی باشه که {0} توی روستا نیست. </value>
+    <value> پرنده ها بهت گفتن که {0} توی روستا نیست. </value>
+  </string>
+  <string key="AboutAugur">
+    <value> تو رمال هستی 🦅. هر صبح میتونی با نگاه کردن به حرکت پرنده ها متوجه بشی چه نقشی قطعا توی بازی نیست. اونا هیچوقت یه نقش رو دوبار بهت نمیگن پس مطمئن باش که به خوبی از اطلاعاتشون استفاده میکنی. </value>
+  </string>
+  <string key="RoleInfoAugur">
+    <value> تو رمال هستی 🦅. تو  قدرت دیدن یکسری چیزها رو داری اما نه در حد و اندازه پیشگو و پیشگوی نگاتیو.شماهر روز صبح با دیدن حرکت پرندگانتان متوجه میشوید چه نقشهایی در بازی نیستند. البته هیچوقت یک اطلاعات دوباره داده نمیشود.هنگامی که نقشها تمام شود پرندگان شما قادر به تشخیص چیزی نیستند </value>
+  </string>
+  <string key="AugurSeesNothing">
+    <value>امروز در آسمان هیچ پرنده ای نیست. احتمالا این معنی رو میده که شما همه ی نقش هایی که تو این بازی نیستند رو دیدید</value>
+  </string>
+  <string key="WolvesVisitBurn">
+    <value> شما سراغ {0} میروید، اما ناگهان متوجه بوی دود میشوید. شما تلاش میکنید فرار کنید اما این برای {1} خیلی دیره. او هم در آتش میسوزه. </value>
+  </string>
+  <string key="DefaultVisitBurn">
+    <value> احتمالا بهتر بود {0} توی خونه میموند... اون به خونه ای رفته بود که در آتش میسوخت. {1}</value>
+  </string>
+  <string key="WolfVisitBurn">
+    <value> گرگ ها امشب هم سعی کردند کسی رو بخورند، اما آتش زن سریعتر بود، {0} نتونست به موقع از خانه ی درحال سوختن فرار کند {1}</value>
+  </string>
+  <string key="ChemistKillWiseElder">
+    <value>حتی اگه هنوز نمیدونید شیمیدان کیه، میتونید مطمئن باشید که دیگه قرار نیست چنین اشتباهی کنه. شیمیدان از کار خودش کنار کشیده و حالا تبدیل به روستایی ساده شده. </value>
+  </string>
+  <string key="ArsonistWinsOverpower">
+    <value> فقط {0} و {1} باقی موندن... ناگهان {0} لبخندی میزنه، کبریتی روشن میکنه و روی {1} میندازه و در آتش سوختنش رو میبینه </value>
+  </string>
+  <string key="ArsonistTeamEnd">
+    <value>تیم آتش زن</value>
+  </string>
+  <string key="HarlotVisitNotHome">
+    <value>شما به خانه {0} رفتی که یکم شیطونی کنید 😅اما کسی خونه نبود</value>
+  </string>
+  <string key="Validate">
+    <value>‼ تصدیق کردن ‼</value>
+  </string>
+  <string key="Valid">
+    <value>✅ معتبر ✅</value>
+  </string>
+  <string key="RoleConfigValid">
+    <value>تنظیمات پیکر بندی نقش در حالت معتبر! قرار دارد  ودر حال حاضر استفاده میشود</value>
+  </string>
+  <string key="RoleConfigInvalid">
+    <value>تنظیمات پیکربندی نقش ها در حالت نامعتبر است! لطفا این حالت را روشن کنید.نقش های بیشتر به بات کمک میکند تا بازی را بهتر بالانس کند.</value>
+  </string>
+  <string key="GroupIdleCount">
+    <value>تا الان {0} بار در این گروه کشته شده است.</value>
+  </string>
+  <string key="NewDGRoleModel">
+    <value>شما الان یک همزاد هستید بنابراین وقتی که {0} بمیره شما نقش اونو میگیرید.</value>
+  </string>
+  <string key="RoleConfigInfo">
+    <value>از کدام نقش ها می خواهید در بازی استفاده کنید؟ 
+				 آموزش پیکربندی:✅ = نقش فعال است ❌ = نقش غیرفعال است
+				 بعد از انتخاب نقش ها ،  نیاز دارید که دکمه ✅تصدیق کنید ✅واقع در گوشه سمت چپ را فشار دهید تا نقش های انتخابی خود را فعال کنید.اگر انتخاب خود را تایید نکنید انتخاب های قبلی نادیده گرفته میشود و همه نقش ها در بازی استفاده میشود.اگر بیش از حد نقشها را غیر فعال کنید ربات قادر به ایجاد یک بازی متعادل نخواهد بود و تایید شکست خواهد خورد.در این حالت نقش های بیشتری رو فعال کنید،اگر اعتبار سنجی معتبر باشد دکمه سمت چپ پایین به شکل ✅ معتبر ✅ در می آید ، در این حالت تنظیمات شما به درستی اعمال شده و مورد استفاده قرار میگیرد.</value>
+  </string>
+  <string key="EnableAllRoles">
+    <value>فعال کردن همه</value>
+  </string>
+  <string key="DisableAllRoles">
+    <value>غیر فعال کردن همه</value>
+  </string>
+  <string key="CHHuntedYou">
+    <value>شکارچی 💂‍♂️تو رو توی محراب عبادت دید!!شما آنقدر غرق در دعا و نیایش بودی که حتی متوجه شمشیر تیزی که از پشت وارد بدنت میشه هم نشدی.متاسفانه کشته شدی گلم</value>
+  </string>
+  <string key="ExitAnonymousMode">
+    <value>شما نمیتوانید به صورت ادمین مخفی از این بات استفاده کنید!!لطفا از این حالت خارج شوید (یا از کسی که این حالت را برای شما فعال کرده بخواهید این کار را برای شما انجام دهد) و دوباره تلاش کنید</value>
+  </string>
+  <string key="AskArsonistNoDoused">
+    <value>دوست داری خونه کی رو به نفت آغشته کنی؟</value>
+  </string>
+  <string key="AlreadyDousedList">
+    <value>\nشما موفق شدین خانه این افراد را با موفقیت آغشته به نفت کنید:{0}</value>
+  </string>
+  <string key="DoppelgangerEnd">
+    <value>☹️آه! واقعا آدم چقدر باید بدبخت باشه که نتونه تنها کاری که براش ساخته شده رو انجام بده؟آیا واقعا همزاد ها افسانه هستن؟متاسفانه این رو هرگز نخواهیم فهمید.{0} در حال حاضر در روستا تنهاست و کسی نیست که از اون تقلید کند.</value>
+  </string>
+  <string key="ArsonistNotFrozen">
+    <value>وقتی داشتی نفت و فندکت را آماده می‌کردی، نسیمی از درگاه وزید و تو یخ زدی 🐺☃️. گرگ برفی اینجا بود! اما اگر یک چیز را بدانی این است که آتش بر یخ پیروز است. همان‌جا کنار یکی از شمع‌های متعدد خانه‌ات ایستادی و گرمای آن یخ را آب کرد و توانستی حرکت کنی. هیچ‌چیز نمی‌تواند جلوی آتش تو را بگیرد! 🔥</value>
+  </string>
+  <string key="Chef">
+    <value>آشپز 🍚</value>
+  </string>
+  <string key="RoleInfoChef">
+    <value>تو آشپز 🍚 هستی. چون همیشه کاسه برنجت را همراه داری، هر روز می‌توانی در آستانه خانه یک نفر برنج بپاشی. درست قبل از غروب از خواب بلند می‌شوی و جای پاها را روی برنج بررسی می‌کنی. این‌طور می‌فهمی که آن شخص از خانه بیرون رفته یا نه و چند نفر دیگر به خانه‌اش آمده‌اند.</value>
+  </string>
+  <string key="AboutChef">
+    <value>تو آشپز 🍚 هستی. چون همیشه کاسه برنجت را همراه داری، هر روز می‌توانی در آستانه خانه یک نفر برنج بپاشی. درست قبل از غروب از خواب بلند می‌شوی و جای پاها را روی برنج بررسی می‌کنی. این‌طور می‌فهمی که آن شخص از خانه بیرون رفته یا نه و چند نفر دیگر به خانه‌اش آمده‌اند.</value>
+  </string>
+  <string key="AskChef">
+    <value>امروز می‌خواهی برنج را در آستانه خانه چه کسی بپاشی؟</value>
+  </string>
+  <string key="ChefFrozen">
+    <value>وقتی در تخت دراز کشیده بودی و به پختن برنج بیشتر فکر می‌کردی، نسیمی به سمتت وزید و تو یخ زدی 🐺☃️. یخ‌زده در تخت دراز کشیدی و به جای این سرمای لعنتی، به برنج داغ و خوشمزه فکر کردی. خورشید طلوع کرد — نتوانستی به موقع از تخت بلند شوی و برنج را بررسی کنی، اما خوشبختانه حالا یخ‌ات آب شده است.</value>
+  </string>
+  <string key="ActionTrackNotHomeVisitedByMul">
+    <value>چند جای پا در برنج دیده می‌شود: متوجه می‌شوی {0} امشب از خانه‌اش بیرون رفته و {1} نفر به دیدارش آمده‌اند!</value>
+  </string>
+  <string key="ActionTrackNotHomeVisitedByOne">
+    <value>چند جای پا در برنج دیده می‌شود: متوجه می‌شوی {0} امشب از خانه‌اش بیرون رفته و یک نفر به دیدارش آمده است!</value>
+  </string>
+  <string key="ActionTrackHomeVisitedByMul">
+    <value>چند جای پا در برنج دیده می‌شود: متوجه می‌شوی {0} امشب از خانه‌اش بیرون نرفته، اما {1} نفر به دیدارش آمده‌اند!</value>
+  </string>
+  <string key="ActionTrackHomeVisitedByOne">
+    <value>چند جای پا در برنج دیده می‌شود: متوجه می‌شوی {0} امشب از خانه‌اش بیرون نرفته، اما یک نفر به دیدارش آمده است!</value>
+  </string>
+  <string key="ActionTrackNotHomeNotVisited">
+    <value>چند جای پا در برنج دیده می‌شود: متوجه می‌شوی {0} امشب از خانه‌اش بیرون رفته، اما هیچ‌کس به دیدارش نیامده است!</value>
+  </string>
+  <string key="ActionTrackHomeNotVisited">
+    <value>هیچ جای پایی در برنج نیست. متوجه می‌شوی {0} امشب از خانه‌اش بیرون نرفته و هیچ‌کس هم به دیدارش نیامده است!</value>
+  </string>
+  <string key="Barkeep">
+    <value>میخانه‌دار 🍸</value>
+  </string>
+  <string key="RoleInfoBarkeep">
+    <value>تو میخانه‌دار 🍸 هستی. هر شب میخانه‌ات را برای همه روستاییان ساده باز می‌کنی. ممکن است بعضی از آن‌ها به میخانه‌ات بیایند و نوشیدنی بنوشند. هر کس ۳ شب را در میخانه‌ات بگذراند مست می‌شود؛ با او دوست می‌شوی و همدیگر را می‌شناسید!</value>
+  </string>
+  <string key="AboutBarkeep">
+    <value>تو میخانه‌دار 🍸 هستی. هر شب میخانه‌ات را برای همه روستاییان ساده باز می‌کنی. ممکن است بعضی از آن‌ها به میخانه‌ات بیایند و نوشیدنی بنوشند. هر کس ۳ شب را در میخانه‌ات بگذراند مست می‌شود؛ با او دوست می‌شوی و همدیگر را می‌شناسید! احتمال اینکه هر روستایی شب به دیدارت بیاید ۱۰ / (تعداد بازیکنان + ۵) است.</value>
+  </string>
+  <string key="BarkeepFrozen">
+    <value>وقتی از پله‌ها پایین می‌آمدی تا امشب میخانه را باز کنی، نسیمی به سمتت وزید و تو یخ زدی 🐺☃️. یخ‌زده روی پله‌ها ایستادی. امشب میخانه بسته می‌ماند... سرانجام خورشید طلوع می‌کند و حالا یخ‌ات آب شده است.</value>
+  </string>
+  <string key="VillagerVisitBar">
+    <value>امشب که به خانه برمی‌گردی، نوری از یک خانه بزرگ در روستا می‌بینی. آن میخانه است! کاری بهتر از نوشیدن یک لیوان نداری، پس داخل می‌شوی. بعد از یک لیوان آبجوی خنک و گوارا، به خانه می‌روی. تا حالا {0} بار به میخانه رفته‌ای.</value>
+  </string>
+  <string key="VillagerVisitBarTurns">
+    <value>امشب که به خانه برمی‌گردی، میخانه با آن آبجوی خوب را به یاد می‌آوری. اه، بی‌خیال، اصلاً همین می‌تواند سبک زندگی جدیدت شود. وارد میخانه می‌شوی و به {0}، میخانه‌دار، سلام می‌کنی. بعد یکی‌یکی آبجوها را سر می‌کشی تا کاملاً مست شوی. حالا مست هستی. 🍻</value>
+  </string>
+  <string key="VillagerVisitBurningBar">
+    <value>امشب که به خانه برمی‌گردی، نوری از یک خانه بزرگ در روستا می‌بینی. آن میخانه است! کاری بهتر از نوشیدن یک لیوان نداری، پس داخل می‌شوی. درست وقتی داشتی نوشیدنی‌ات را می‌خوردی، بوی دود حس می‌کنی... میخانه در آتش است 🔥! نتوانستی به موقع بیرون بیایی و با آخرین آبجوی گران‌بهایت که هنوز در دستت بود، سوختی.</value>
+  </string>
+  <string key="BarOpenEmpty">
+    <value>مثل هر شب میخانه‌ات را باز می‌کنی، اما ساعت‌ها تنها آنجا می‌نشینی... یک جایی است که خوابت می‌برد. کسب‌وکار بدون مشتری چه فایده‌ای دارد؟</value>
+  </string>
+  <string key="BarOpenFull">
+    <value>مثل هر شب میخانه‌ات را باز می‌کنی. طول نمی‌کشد که در باز می‌شود و کسی وارد می‌شود! هورا، مشتری! تعداد مشتری‌های امشب: {0}</value>
+  </string>
+  <string key="BarNewDrunks">
+    <value>امشب واقعاً کلی آبجو پخش کردی! این تصمیم شاید برای همه سالم‌ترین نبوده... این افراد حالا مست هستند 🍻: {0}</value>
+  </string>
+  <string key="BarVisitorBurn">
+    <value>فکر اینکه {0} امشب به میخانه بیاید خیلی هم خوب نبود... میخانه به آتش کشیده شد! همه کسانی که داخل میخانه بودند با آن سوختند. {1}</value>
+  </string>
+  <string key="Media">
+    <value>گیف‌ها و استیکرها</value>
+  </string>
+  <string key="MediaSettingsInfo">
+    <value>یک موقعیت را برای تنظیم انتخاب کنید. یک گیف یا استیکر با کپشن /setgif &lt;situation&gt; به گروه بفرستید، یا با /setgif &lt;situation&gt; به آن پاسخ دهید.</value>
+  </string>
+  <string key="MediaInfo">
+    <value>موقعیت: {0}
+وضعیت فعلی: {1}
+
+یک گیف یا استیکر با کپشن /setgif {2} به گروه بفرستید، یا با /setgif {2} به آن پاسخ دهید.
+برای حذف آن از /cleargif {2} استفاده کنید.</value>
+  </string>
+  <string key="MediaSetA">
+    <value>رسانه {0} روی {1} تنظیم شد.</value>
+  </string>
+  <string key="MediaClearedA">
+    <value>رسانه {0} حذف شد.</value>
+  </string>
+  <string key="MediaNotSetA">
+    <value>هیچ رسانه‌ای برای {0} تنظیم نشده بود.</value>
+  </string>
+  <string key="MediaNotSet">
+    <value>تنظیم نشده</value>
+  </string>
+  <string key="MediaRemove">
+    <value>حذف</value>
+  </string>
+  <string key="MediaUsage">
+    <value>استفاده: یک گیف یا استیکر با کپشن /setgif &lt;situation&gt; بفرستید، یا با /setgif &lt;situation&gt; به آن پاسخ دهید.
+موقعیت‌ها: {0}</value>
+  </string>
+  <string key="MediaUsageSituation">
+    <value>یک گیف یا استیکر به دستور /setgif برای {0} (/{1}) پیوست کنید (کپشن یا پاسخ).</value>
+  </string>
+  <string key="MediaList">
+    <value>رسانه‌های تنظیم‌شده:
+{0}</value>
+  </string>
+  <string key="MediaListEmpty">
+    <value>هنوز هیچ رسانه‌ای تنظیم نشده است. از /setgif &lt;situation&gt; همراه با یک گیف یا استیکر استفاده کنید.</value>
+  </string>
+  <string key="MediaKindGif">
+    <value>گیف</value>
+  </string>
+  <string key="MediaKindSticker">
+    <value>استیکر</value>
+  </string>
+  <string key="MediaStartGame">
+    <value>شروع بازی</value>
+  </string>
+  <string key="MediaStartChaos">
+    <value>شروع بازی آشوب</value>
+  </string>
+  <string key="MediaWolvesEat">
+    <value>خوردن قربانی توسط گرگ‌ها</value>
+  </string>
+  <string key="MediaSerialKillerKill">
+    <value>کشتن قربانی توسط قاتل سریالی</value>
+  </string>
+  <string key="MediaBurn">
+    <value>آتش‌زدن آتش‌افروز</value>
+  </string>
+  <string key="MediaWolvesSpotted">
+    <value>مشاهده گورکن توسط گرگ‌ها</value>
+  </string>
+  <string key="MediaSerialKillerSpotted">
+    <value>مشاهده گورکن توسط قاتل سریالی</value>
+  </string>
+  <string key="MediaBurningBar">
+    <value>رفتن روستایی به میخانه در حال سوختن</value>
+  </string>
+  <string key="MediaWinWolves">
+    <value>برد گرگ‌ها</value>
+  </string>
+  <string key="MediaWinVillage">
+    <value>برد روستا</value>
+  </string>
+  <string key="MediaWinTanner">
+    <value>برد دباغ</value>
+  </string>
+  <string key="MediaWinCult">
+    <value>برد فرقه</value>
+  </string>
+  <string key="MediaWinSerialKiller">
+    <value>برد قاتل سریالی</value>
+  </string>
+  <string key="MediaWinArsonist">
+    <value>برد آتش‌افروز</value>
+  </string>
+  <string key="MediaWinLovers">
+    <value>برد عاشقان</value>
+  </string>
+  <string key="MediaNoWinner">
+    <value>بدون برنده</value>
+  </string>
+</strings>
